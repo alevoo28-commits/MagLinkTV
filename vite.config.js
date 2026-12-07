@@ -10,9 +10,9 @@ export default defineConfig({
       registerType: 'prompt',
       includeAssets: ['favicon.ico', 'logo.webp', 'favicon.svg', 'icon-192.png', 'icon-512.png'],
       manifest: {
-        id: 'com.maglinktv.app',
-        name: 'MagLink TV',
-        short_name: 'MagLink TV',
+        id: 'com.xukitv.app',
+        name: 'Xuki TV',
+        short_name: 'Xuki TV',
         description: 'Toda la TV en vivo en tu mano',
         theme_color: '#000000',
         background_color: '#000000',

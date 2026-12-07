@@ -9,7 +9,7 @@ export function InstallPrompt() {
     const handler = (e) => {
       e.preventDefault()
       setPrompt(e)
-      if (localStorage.getItem('maglinktv_dismissed_install') !== 'true') setVisible(true)
+      if (localStorage.getItem('xukitv_dismissed_install') !== 'true') setVisible(true)
     }
     window.addEventListener('beforeinstallprompt', handler)
     window.addEventListener('appinstalled', () => { setVisible(false); setPrompt(null) })
@@ -25,7 +25,7 @@ export function InstallPrompt() {
 
   const dismiss = () => {
     setVisible(false)
-    localStorage.setItem('maglinktv_dismissed_install', 'true')
+    localStorage.setItem('xukitv_dismissed_install', 'true')
   }
 
   if (!visible) return null
@@ -45,7 +45,7 @@ export function InstallPrompt() {
         </div>
 
         <div className="flex flex-col">
-          <p className="text-txt-1 text-[13px] font-semibold">Instalar MagLink TV</p>
+          <p className="text-txt-1 text-[13px] font-semibold">Instalar Xuki TV</p>
           <p className="text-txt-2 text-[11px] font-normal mt-0.5 max-w-[180px] leading-snug">
             Instalá la app para una experiencia más fluida.
           </p>

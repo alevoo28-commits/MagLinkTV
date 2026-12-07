@@ -30,7 +30,7 @@ export function SourceOfflineScreen() {
         <div className="flex flex-col gap-3">
           <h1 className="text-white text-2xl font-black uppercase tracking-widest">Señal No Disponible</h1>
           <p className="text-slate-200 text-sm font-medium leading-relaxed max-w-sm drop-shadow-md">
-            Este stream proviene de servidores externos ajenos a MagLink TV y no pudo cargarse en este momento. Probá otro canal o intentá de nuevo más tarde.
+            Este stream proviene de servidores externos ajenos a Xuki TV y no pudo cargarse en este momento. Probá otro canal o intentá de nuevo más tarde.
           </p>
         </div>
 
@@ -39,7 +39,7 @@ export function SourceOfflineScreen() {
           style={{ background: 'rgba(255,255,255,0.025)', border: '1px solid rgba(255,255,255,0.06)' }}>
           <p className="text-slate-300 text-[11px] leading-relaxed">
             <span className="text-white/60 font-semibold">Recordatorio: </span>
-            MagLink TV actúa como cliente de reproducción y no controla ni opera los servidores externos desde los cuales se transmite el contenido.
+            Xuki TV actúa como cliente de reproducción y no controla ni opera los servidores externos desde los cuales se transmite el contenido.
           </p>
         </div>
 
@@ -53,7 +53,7 @@ export function SourceOfflineScreen() {
         </button>
 
         <p className="text-txt-3 text-[10px] tracking-widest uppercase font-medium">
-          © 2026 MagLink TV
+          © 2026 Xuki TV
         </p>
       </div>
     </div>

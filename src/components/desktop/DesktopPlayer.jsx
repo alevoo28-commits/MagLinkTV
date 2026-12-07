@@ -317,6 +317,11 @@ export function DesktopPlayer(props) {
               <p className={`text-white/50 font-medium leading-relaxed ${isPortrait ? 'text-xs' : isTV ? 'text-base' : 'text-sm'}`}>
                 No se pudo cargar la señal en este momento. Probá otro canal o intentá de nuevo.
               </p>
+              {(error?.code || error?.message) && (
+                <p className="text-white/30 text-[11px] font-mono tracking-wider">
+                  Código: {error.code ?? '—'}{error.data?.[1] != null ? ` · ${error.data[1]}` : ''}{!error.code && error.message ? ` · ${error.message}` : ''}
+                </p>
+              )}
               <button
                 onClick={() => retry?.()}
                 className={`mt-2 flex items-center gap-2 px-6 py-3 rounded-2xl bg-accent/10 border border-accent/30 text-accent font-semibold hover:bg-accent/20 transition-all ${isTV ? 'text-base' : 'text-sm'}`}

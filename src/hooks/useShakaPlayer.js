@@ -3,13 +3,14 @@ import shaka from 'shaka-player/dist/shaka-player.compiled'
 
 // ─── Shaka config optimizada para IPTV ────────────────────────────────────────
 const SHAKA_CONFIG = {
-  preferredAudioLanguage: 'es-419',
+  // Shaka 5: preferredAudioLanguage fue reemplazado por preferredAudio
+  preferredAudio: [{ language: 'es-419' }],
   streaming: {
     bufferingGoal: 4,
     rebufferingGoal: 1.5,
     bufferBehind: 8,
     lowLatencyMode: true,
-    alwaysStreamText: true,
+    ignoreTextStreamFailures: true,
     stallEnabled: true,
     stallThreshold: 2,
     stallSkip: 0.1,

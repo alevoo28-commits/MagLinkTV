@@ -1,16 +1,41 @@
-# React + Vite
+# Xuki TV
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Reproductor de TV en vivo para navegador, celular y Android TV, pensado para usarse con control remoto. Hecho con React, Vite, Tailwind y Shaka Player.
 
-Currently, two official plugins are available:
+## Requisitos
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- [Node.js](https://nodejs.org) (versión LTS)
+- Para generar el APK: [Android Studio](https://developer.android.com/studio)
 
-## React Compiler
+## Uso
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```bash
+npm install      # una sola vez
+npm run dev      # abre la app en http://localhost:5173
+```
 
-## Expanding the ESLint configuration
+## Comandos
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+| Comando | Qué hace |
+|---|---|
+| `npm run dev` | Levanta la app en modo desarrollo |
+| `npm run build` | Genera la versión optimizada en `dist/` |
+| `npm run android` | Compila, copia la app al proyecto Android y lo abre en Android Studio |
+| `npm run m3u -- <enlace-o-archivo> [--pais CL] [--probar]` | Agrega los canales de una lista M3U, omitiendo los que ya están |
+| `npm run epg:cl` | Actualiza la guía de programación de los canales de Chile |
+
+## Canales
+
+- La lista de canales está en `src/data/demoChannels.json`.
+- Desde la app, el botón **Lista** permite cargar listas M3U. Esos canales se guardan en el navegador del usuario.
+- La guía de programación (XMLTV) está en `public/data/`.
+
+Usá solo señales que tengas permiso de reproducir y distribuir.
+
+## Estructura
+
+- `src/components/` — pantallas y componentes de la interfaz
+- `src/hooks/` — canales, guía de programación y reproductor (Shaka)
+- `src/utils/` — filtros de canales y lectura de listas M3U
+- `scripts/` — comandos de mantenimiento (listas M3U, guía)
+- `android/` — proyecto Android (Capacitor)

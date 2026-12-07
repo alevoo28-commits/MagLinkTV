@@ -1,0 +1,248 @@
+[
+  {
+    "id": "demo-star-channel",
+    "name": "Demo STAR CHANNEL",
+    "logo": "/logo.webp",
+    "url": "http://138.121.15.230:9002/STAR-CHANNEL/index.m3u8"
+  },
+  {
+    "id": "demo-a035",
+    "name": "Demo A035",
+    "logo": "/logo.webp",
+    "url": "http://190.61.47.54:8000/play/a035/index.m3u8"
+  },
+  {
+    "id": "cl-ucv-television",
+    "name": "UCV Televisión",
+    "logo": "https://i.imgur.com/2VL4Pts.png",
+    "url": "https://unlimited1-cl-isp.dps.live/ucvtv2/ucvtv2.smil/playlist.m3u8",
+    "category": "Locales",
+    "country": "CL",
+    "streamType": "hls",
+    "tvgId": "UCVTV.cl"
+  },
+  {
+    "id": "cl-24-play",
+    "name": "24 Play",
+    "logo": "/logo.webp",
+    "url": "https://mdstrm.com/live-stream-playlist/57d1a22064f5d85712b20dab.m3u8",
+    "category": "Noticias",
+    "country": "CL",
+    "streamType": "hls",
+    "tvgId": ""
+  },
+  {
+    "id": "cl-24-horas",
+    "name": "24 horas",
+    "logo": "https://i.imgur.com/0rF6Kub.png",
+    "url": "https://mdstrm.com/live-stream-playlist/689ba606ecfe7915e1f8f741.m3u8",
+    "category": "Noticias",
+    "country": "CL",
+    "streamType": "hls",
+    "tvgId": "Canal.24.Horas.(Chile).cl"
+  },
+  {
+    "id": "cl-ntv",
+    "name": "NTV",
+    "logo": "https://i.imgur.com/pt2Kj1A.png",
+    "url": "https://mdstrm.com/live-stream-playlist/5aaabe9e2c56420918184c6d.m3u8",
+    "category": "Locales",
+    "country": "CL",
+    "streamType": "hls",
+    "tvgId": "NTV.cl",
+    "geoBlocked": true
+  },
+  {
+    "id": "cl-tv-chile",
+    "name": "TV Chile",
+    "logo": "https://i.imgur.com/yCL888l.png",
+    "url": "https://mdstrm.com/live-stream-playlist/533adcc949386ce765657d7c.m3u8",
+    "category": "Locales",
+    "country": "CL",
+    "streamType": "hls",
+    "tvgId": "TV.Chile.cl",
+    "geoBlocked": true
+  },
+  {
+    "id": "cl-canal-13",
+    "name": "Canal 13",
+    "logo": "https://i.imgur.com/JIo1HBs.png",
+    "url": "https://redirector.dps.live/hls/13cl/playlist.m3u8",
+    "category": "Locales",
+    "country": "CL",
+    "streamType": "hls",
+    "tvgId": "Canal.13.de.Chile.cl"
+  },
+  {
+    "id": "cl-tv",
+    "name": "TV+",
+    "logo": "https://i.imgur.com/NtuZIEJ.png",
+    "url": "https://jireh-8-hls-video-us-isp.dps.live/hls-video/ey6283je82983je9823je8jowowiekldk9838274/tvmas/tvmas.smil/playlist.m3u8",
+    "category": "Locales",
+    "country": "CL",
+    "streamType": "hls",
+    "tvgId": "TVPlus.cl"
+  },
+  {
+    "id": "cl-chilevision",
+    "name": "Chilevisión",
+    "logo": "https://i.imgur.com/2Pu8yXf.png",
+    "url": "https://redirector.rudo.video/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd/chv/chv.smil/playlist.m3u8",
+    "category": "Locales",
+    "country": "CL",
+    "streamType": "hls",
+    "tvgId": "Canal.Chilevisión.(CHV).cl",
+    "geoBlocked": true
+  },
+  {
+    "id": "cl-uchile-tv",
+    "name": "UChile TV",
+    "logo": "https://i.imgur.com/mF2W8Uh.png",
+    "url": "https://unlimited1-us.dps.live/uchiletv/uchiletv.smil/playlist.m3u8",
+    "category": "Locales",
+    "country": "CL",
+    "streamType": "hls",
+    "tvgId": "UChileTV.cl"
+  },
+  {
+    "id": "cl-t13-en-vivo",
+    "name": "T13 en vivo",
+    "logo": "https://i.imgur.com/3CEijac.png",
+    "url": "https://redirector.rudo.video/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd/t13/t13.smil/playlist.m3u8",
+    "category": "Noticias",
+    "country": "CL",
+    "streamType": "hls",
+    "tvgId": "T13.cl"
+  },
+  {
+    "id": "cl-13-cultura",
+    "name": "13 Cultura",
+    "logo": "https://i.imgur.com/49QkKWv.png",
+    "url": "https://origin.dpsgo.com/ssai/event/GI-9cp_bT8KcerLpZwkuhw/master.m3u8",
+    "category": "Documentales",
+    "country": "CL",
+    "streamType": "hls",
+    "tvgId": "13C.cl"
+  },
+  {
+    "id": "cl-13-kids",
+    "name": "13 Kids",
+    "logo": "https://i.imgur.com/m6y9AMe.png",
+    "url": "https://origin.dpsgo.com/ssai/event/LhHrVtyeQkKZ-Ye_xEU75g/master.m3u8",
+    "category": "Infantiles",
+    "country": "CL",
+    "streamType": "hls",
+    "tvgId": "13Kids.cl"
+  },
+  {
+    "id": "cl-13-realities",
+    "name": "13 Realities",
+    "logo": "https://i.imgur.com/p1Qpljw.png",
+    "url": "https://origin.dpsgo.com/ssai/event/g7_JOM0ORki9SR5RKHe-Kw/master.m3u8",
+    "category": "Series y Entretenimiento",
+    "country": "CL",
+    "streamType": "hls",
+    "tvgId": "13Realities.cl"
+  },
+  {
+    "id": "cl-13-teleseries",
+    "name": "13 Teleseries",
+    "logo": "https://i.imgur.com/aJMBnse.png",
+    "url": "https://origin.dpsgo.com/ssai/event/f4TrySe8SoiGF8Lu3EIq1g/master.m3u8",
+    "category": "Series y Entretenimiento",
+    "country": "CL",
+    "streamType": "hls",
+    "tvgId": "13T.cl"
+  },
+  {
+    "id": "cl-el-pinguino-tv",
+    "name": "El Pingüino TV",
+    "logo": "https://i.imgur.com/ohXs2NV.png",
+    "url": "https://redirector.rudo.video/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/pinguinotv/pinguinotv.smil/playlist.m3u8",
+    "category": "Locales",
+    "country": "CL",
+    "streamType": "hls",
+    "tvgId": "ElPinguinoTV.cl"
+  },
+  {
+    "id": "cl-deportes13",
+    "name": "Deportes13",
+    "logo": "https://i.imgur.com/GRpxoPf.png",
+    "url": "https://origin.dpsgo.com/ssai/event/uFiYkh4CQPCPgbs7WPKhXw/master.m3u8",
+    "category": "Deportes",
+    "country": "CL",
+    "streamType": "hls",
+    "tvgId": "D13.cl",
+    "geoBlocked": true
+  },
+  {
+    "id": "cl-tvn-3",
+    "name": "TVN 3",
+    "logo": "https://i.imgur.com/84lWqRi.png",
+    "url": "https://mdstrm.com/live-stream-playlist/5653641561b4eba30a7e4929.m3u8",
+    "category": "Locales",
+    "country": "CL",
+    "streamType": "hls",
+    "tvgId": "TVN3.cl"
+  },
+  {
+    "id": "cl-chilevision-noticias",
+    "name": "Chilevisión Noticias",
+    "logo": "https://i.imgur.com/Qh6d0A9.png",
+    "url": "https://redirector.rudo.video/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/chvn/chvn.smil/playlist.m3u8",
+    "category": "Noticias",
+    "country": "CL",
+    "streamType": "hls",
+    "tvgId": "CHVNoticias.cl"
+  },
+  {
+    "id": "cl-solotv",
+    "name": "SoloTV",
+    "logo": "https://i.imgur.com/Ad2ueID.png",
+    "url": "https://stream.making.cl/memfs/ee909361-73e9-4e74-8391-5f1b0b8006c2.m3u8",
+    "category": "Locales",
+    "country": "CL",
+    "streamType": "hls",
+    "tvgId": "SoloTV.cl"
+  },
+  {
+    "id": "cl-mega",
+    "name": "Mega",
+    "logo": "https://i.imgur.com/CYdWSDb.png",
+    "url": "https://unlimited2-cl-isp.dps.live/mega/mega.smil/playlist.m3u8",
+    "category": "Locales",
+    "country": "CL",
+    "streamType": "hls",
+    "tvgId": "Canal.Mega.(Chile).cl"
+  },
+  {
+    "id": "cl-bio-bio-tv",
+    "name": "Bio Bio TV",
+    "logo": "https://i.imgur.com/wrRufts.png",
+    "url": "https://redirector.rudo.video/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/bbtv/bbtv.smil/playlist.m3u8",
+    "category": "Locales",
+    "country": "CL",
+    "streamType": "hls",
+    "tvgId": "biobiochile.cl"
+  },
+  {
+    "id": "demo-bbb-dash",
+    "name": "Demo DASH (Big Buck Bunny)",
+    "logo": "/logo.webp",
+    "url": "https://dash.akamaized.net/akamai/bbb_30fps/bbb_30fps.mpd",
+    "category": "Películas",
+    "country": "Internacional",
+    "streamType": "dash",
+    "tvgId": ""
+  },
+  {
+    "id": "demo-mux-hls",
+    "name": "Demo HLS (Mux)",
+    "logo": "/logo.webp",
+    "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+    "category": "Series y Entretenimiento",
+    "country": "Internacional",
+    "streamType": "hls",
+    "tvgId": ""
+  }
+]

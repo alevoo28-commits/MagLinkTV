@@ -3,7 +3,7 @@ import previewLogo from './preview.webp'
 
 export function SplashScreen({ onFinish }) {
   const [phase, setPhase] = useState(0) // 0=oculto, 1=visible, 2=salida
-  const [version, setVersion] = useState('3.0.0')
+  const [version, setVersion] = useState('')
   const [progress, setProgress] = useState(0)
 
   useEffect(() => {
@@ -98,7 +98,7 @@ export function SplashScreen({ onFinish }) {
                 textShadow: '0 0 30px rgba(0,229,255,0.12), 0 4px 24px rgba(0,0,0,0.9)',
               }}
             >
-              MagLink<span style={{ color: '#00E5FF' }}>·</span>TV
+              Xuki<span style={{ color: '#00E5FF' }}>·</span>TV
             </h1>
             {/* Badge versión */}
             <div
@@ -111,7 +111,7 @@ export function SplashScreen({ onFinish }) {
             >
               <div className="w-1.5 h-1.5 rounded-full bg-accent" style={{ boxShadow: '0 0 6px rgba(0,229,255,0.8)' }} />
               <span className="text-accent/80 text-[11px] font-bold tracking-[0.2em] uppercase">
-                Versión {version}
+                {version ? `Versión ${version}` : 'Xuki TV'}
               </span>
             </div>
           </div>

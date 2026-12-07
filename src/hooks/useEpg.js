@@ -1,5 +1,8 @@
 import { useState, useEffect } from 'react'
 
+// Guías de programación (XMLTV) en public/data. epg-cl.xml se actualiza con `npm run epg:cl`
+const EPG_FILES = ['/data/epg-cl.xml']
+
 // Fuera del hook — siempre disponible, sin problemas de hoisting
 function parseXmlTime(str) {
   if (!str) return new Date()
@@ -47,9 +50,9 @@ export function useEpg(channels) {
       try {
         setLoading(true)
 
-        const cacheKey = 'maglinktv_epg_cache'
-        const cacheTimeKey = 'maglinktv_epg_cache_time'
-        const cacheSigKey = 'maglinktv_epg_cache_sig'
+        const cacheKey = 'xukitv_epg_cache'
+        const cacheTimeKey = 'xukitv_epg_cache_time'
+        const cacheSigKey = 'xukitv_epg_cache_sig'
         const now = Date.now()
         const minTime = now - 2 * 60 * 60 * 1000
         const maxTime = now + 30 * 60 * 60 * 1000
@@ -88,10 +91,17 @@ export function useEpg(channels) {
           console.warn('Failed to read EPG cache', e)
         }
 
-        const res = await fetch(`/data/epg-tgdrjoarjq.xml?t=${Date.now()}`)
-        if (!res.ok) throw new Error('EPG not found')
-
-        const xmlText = await res.text()
+        // Se leen todas las guías; si alguna falla, se usan las demás
+        const texts = await Promise.all(EPG_FILES.map(async (file) => {
+          try {
+            const res = await fetch(`${file}?t=${Date.now()}`)
+            return res.ok ? await res.text() : ''
+          } catch {
+            return ''
+          }
+        }))
+        const xmlText = texts.join('\n')
+        if (!xmlText.trim()) throw new Error('EPG not found')
         const parsedData = {}
         const programmeRe = /<programme\s+([^>]*)>([\s\S]*?)<\/programme>/g
         let match
@@ -141,7 +151,7 @@ export function useEpg(channels) {
     }
 
     fetchEpg()
-  }, [])
+  }, [channels])
 
   return { epgData, loading }
 }

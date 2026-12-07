@@ -39,7 +39,7 @@ export function MaintenanceScreen() {
           style={{ background: 'rgba(255,255,255,0.025)', border: '1px solid rgba(255,255,255,0.06)' }}>
           <p className="text-slate-300 text-[11px] leading-relaxed">
             <span className="text-white/60 font-semibold">Recordatorio: </span>
-            MagLink TV es un reproductor multimedia. No aloja ni distribuye contenido. Los streams son transmitidos desde servidores externos de terceros.
+            Xuki TV es un reproductor multimedia. No aloja ni distribuye contenido. Los streams son transmitidos desde servidores externos de terceros.
           </p>
         </div>
 
@@ -53,7 +53,7 @@ export function MaintenanceScreen() {
         </button>
 
         <p className="text-txt-3 text-[10px] tracking-widest uppercase font-medium">
-          © 2026 MagLink TV
+          © 2026 Xuki TV
         </p>
       </div>
     </div>

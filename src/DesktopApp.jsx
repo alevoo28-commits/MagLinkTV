@@ -3,18 +3,20 @@ import { init } from '@noriginmedia/norigin-spatial-navigation'
 import { useChannels } from './hooks/useChannels'
 import { useEpg } from './hooks/useEpg'
 import { DesktopLayout } from './components/desktop/DesktopLayout'
-import channels from './data/premiumChannels_clean.json'
+import { ImportListModal } from './components/ImportListModal'
 
 export function DesktopApp() {
   const {
+    channels, customChannels, addCustomChannels, clearCustomChannels,
     filteredChannels, activeFilter, setActiveFilter,
     searchQuery, setSearchQuery, recentIds, addRecent, clearRecents,
     toggleFavorite, isFavorite, favoriteIds,
   } = useChannels()
 
   const { epgData } = useEpg(channels)
+  const [showImport, setShowImport] = useState(false)
   const [selectedChannel, setSelectedChannel] = useState(() => {
-    const savedId = localStorage.getItem('maglinktv_last_channel')
+    const savedId = localStorage.getItem('xukitv_last_channel')
     if (savedId) {
       const ch = channels.find(c => c.id === savedId)
       if (ch) return ch
@@ -30,13 +32,18 @@ export function DesktopApp() {
     })
   }, [])
 
+  // El botón "Agregar lista" de la barra de filtros abre la ventana de importación
+  useEffect(() => {
+    const open = () => setShowImport(true)
+    window.addEventListener('open-import', open)
+    return () => window.removeEventListener('open-import', open)
+  }, [])
+
   const handleChannelClick = (channel) => {
     addRecent(channel.id)
     setSelectedChannel(channel)
-    localStorage.setItem('maglinktv_last_channel', channel.id)
+    localStorage.setItem('xukitv_last_channel', channel.id)
   }
-
-  // Removed unused getNowPlaying and epgNow
 
   const commonProps = {
     selectedChannel,
@@ -51,6 +58,15 @@ export function DesktopApp() {
   return (
     <>
       <DesktopLayout {...commonProps} />
+      {showImport && (
+        <ImportListModal
+          channels={channels}
+          customCount={customChannels.length}
+          onImport={addCustomChannels}
+          onClearCustom={clearCustomChannels}
+          onClose={() => setShowImport(false)}
+        />
+      )}
     </>
   )
 }

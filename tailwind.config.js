@@ -17,13 +17,16 @@ export default {
           hover: '#1a1a1a',
           active: '#222222',
         },
-        // Accent color based on OKLCH(0.7 0.16 250) - violet/blue
+        // Accent: cian de marca (hex para que funcionen los modificadores /opacidad)
         accent: {
-          DEFAULT: 'oklch(0.7 0.16 250)',
-          soft: 'oklch(0.7 0.16 250 / 0.18)',
-          muted: 'oklch(0.62 0.18 290)',
-          deep: 'oklch(0.5 0.14 250)',
+          DEFAULT: '#00E5FF',
+          soft: 'rgba(0,229,255,0.18)',
+          muted: '#00B8CC',
+          deep: '#008A99',
         },
+        'accent-2': '#7DF3FF',
+        'accent-3': '#5B6CFF',
+        warning: '#FFB547',
         txt: {
           1: 'oklch(0.98 0.005 260)',
           2: 'oklch(0.74 0.02 260)',
@@ -34,8 +37,8 @@ export default {
       },
       boxShadow: {
         '4xl': '32px',
-        'glow': '0 0 34px oklch(0.7 0.16 250 / 0.6), 0 18px 50px rgba(0,0,0,0.55)',
-        'glow-sm': '0 0 26px oklch(0.7 0.16 250 / 0.5)',
+        'glow': '0 0 34px rgba(0,229,255,0.6), 0 18px 50px rgba(0,0,0,0.55)',
+        'glow-sm': '0 0 26px rgba(0,229,255,0.5)',
       },
       backdropBlur: {
         xs: '12px',

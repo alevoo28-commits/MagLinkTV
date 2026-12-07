@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react'
-import { Search, X, Layers, Star, Globe, Film, Tv, Baby, Trophy, BookOpen, Music, Globe2, Info } from 'lucide-react'
+import { Search, X, Layers, Star, Globe, Film, Tv, Baby, Trophy, BookOpen, Music, Globe2, Info, ListPlus } from 'lucide-react'
 
 export const FILTERS = [
   { id: 'Todos',              label: 'Todos',         icon: Layers   },
@@ -84,6 +84,20 @@ export function SearchInput({ value, onChange, onClear, isTV, isPortrait, search
   )
 }
 
+// ─── Botón "Agregar lista" ───────────────────────────────────────────────────
+function AddListButton() {
+  return (
+    <button
+      onClick={() => window.dispatchEvent(new Event('open-import'))}
+      title="Agregar lista M3U"
+      className="h-9 px-3 rounded-xl flex items-center gap-1.5 text-accent bg-accent/10 border border-accent/20 hover:bg-accent/20 transition-all shrink-0 text-xs font-semibold"
+    >
+      <ListPlus size={15} />
+      <span className="hidden sm:inline">Lista</span>
+    </button>
+  )
+}
+
 // ─── FilterBar ────────────────────────────────────────────────────────────────
 export function FilterBar({
   visibleFilters, activeFilter, setActiveFilter,
@@ -109,6 +123,7 @@ export function FilterBar({
                 focused={false}
               />
             </div>
+            <AddListButton />
             <button
               onClick={onOpenTerms}
               className="w-9 h-9 rounded-xl flex items-center justify-center text-white/30 bg-white/5 hover:bg-white/10 hover:text-white/60 transition-all shrink-0"
@@ -166,6 +181,7 @@ export function FilterBar({
           )}
 
           {/* Info button */}
+          <AddListButton />
           <button
             onClick={onOpenTerms}
             className="w-9 h-9 rounded-xl flex items-center justify-center text-white/30 bg-white/5 hover:bg-white/10 hover:text-white/60 transition-all shrink-0"

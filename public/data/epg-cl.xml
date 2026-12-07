@@ -1,0 +1,1704 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tv generator-info-name="update-epg-cl">
+<channel id="Canal.TVN.(Chile).cl">
+    <display-name lang="es">Canal TVN (Chile)</display-name>
+    <icon src="https://imagenes.gatotv.com/logos/canales/oscuros/tvn_chile-mediano.png" />
+    <icon src="https://imagenes.gatotv.com/logos/canales/oscuros/tvn_chile-mediano.png" />
+    <url>http://www.gatotv.com</url>
+  </channel>
+<channel id="Canal.Mega.(Chile).cl">
+    <display-name lang="es">Canal Mega (Chile)</display-name>
+    <icon src="https://imagenes.gatotv.com/logos/canales/oscuros/mega_chile-mediano.png" />
+    <icon src="https://imagenes.gatotv.com/logos/canales/oscuros/mega_chile-mediano.png" />
+    <url>http://www.gatotv.com</url>
+  </channel>
+<channel id="Canal.Chilevisión.(CHV).cl">
+    <display-name lang="es">Canal Chilevisión (CHV)</display-name>
+    <icon src="https://imagenes.gatotv.com/logos/canales/oscuros/chilevision-mediano.png" />
+    <icon src="https://imagenes.gatotv.com/logos/canales/oscuros/chilevision-mediano.png" />
+    <url>http://www.gatotv.com</url>
+  </channel>
+<channel id="Canal.13.de.Chile.cl">
+    <display-name lang="es">Canal 13 de Chile</display-name>
+    <icon src="https://imagenes.gatotv.com/logos/canales/oscuros/13_de_chile-mediano.png" />
+    <icon src="https://imagenes.gatotv.com/logos/canales/oscuros/13_de_chile-mediano.png" />
+    <url>http://www.gatotv.com</url>
+  </channel>
+<channel id="Canal.24.Horas.(Chile).cl">
+    <display-name lang="es">Canal 24 Horas (Chile)</display-name>
+    <icon src="https://imagenes.gatotv.com/logos/canales/oscuros/24_horas_chile-mediano.png" />
+    <icon src="https://imagenes.gatotv.com/logos/canales/oscuros/24_horas_chile-mediano.png" />
+    <url>http://www.gatotv.com</url>
+  </channel>
+<channel id="TV.Chile.cl">
+    <display-name lang="en">TV Chile</display-name>
+    <icon src="https://cdn.tvpassport.com/image/station/240x135/v2/s16046_h15_ab.png" />
+    <icon src="https://cdn.tvpassport.com/image/station/240x135/v2/s16046_h15_ab.png" />
+    <url>http://www.tvpassport.com</url>
+  </channel>
+<programme start="20261206003000 -0600" stop="20261206011500 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">El cuento del tío</title>
+  </programme>
+<programme start="20261206011500 -0600" stop="20261206020000 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">La Vida Es una Lotería</title>
+  </programme>
+<programme start="20261206020000 -0600" stop="20261206024500 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">La Vida Es una Lotería</title>
+  </programme>
+<programme start="20261206024500 -0600" stop="20261206031500 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">Santa Misa</title>
+  </programme>
+<programme start="20261206031500 -0600" stop="20261206040000 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">Extreme Makeover</title>
+  </programme>
+<programme start="20261206040000 -0600" stop="20261206055500 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">El Chavo del Ocho</title>
+    <desc lang="es">Las vivencias de El Chavo (Roberto Gómez Bolaños), Kiko (Carlos Villagrán), la Chilindrina (María Antonieta de las Nieves), Ñoño (Édgar Vivar) que juntos hacen un sinfín de travesuras a Doña Florinda (Florinda Meza), Don Ramón (Ramón Valdés), Doña Clotilde (Angelines Fernández), el Señor Barriga (Édgar Vivar) y el Profesor Jirafales (Rubén Aguirre).</desc>
+    <date>1972</date>
+    <category lang="es">Comedia</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/el_chavo_del_ocho.jpg" />
+    <rating system="MX">
+      <value>TV-PG</value>
+    </rating>
+    <star-rating system="MX">
+      <value>9.0</value>
+    </star-rating>
+  </programme>
+<programme start="20261206055500 -0600" stop="20261206084500 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">Ironman</title>
+  </programme>
+<programme start="20261206084500 -0600" stop="20261206104500 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">El Analfabeto</title>
+  </programme>
+<programme start="20261206104500 -0600" stop="20261206123000 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">24 Horas al Día</title>
+  </programme>
+<programme start="20261206123000 -0600" stop="20261206170000 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">Chile conectado</title>
+  </programme>
+<programme start="20261206170000 -0600" stop="20261206180000 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">MasterChef Chile</title>
+  </programme>
+<programme start="20261206180000 -0600" stop="20261206193500 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">24 Horas Central</title>
+  </programme>
+<programme start="20261206193500 -0600" stop="20261206194000 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">TV tiempo</title>
+  </programme>
+<programme start="20261206194000 -0600" stop="20261206214500 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">MasterChef Chile</title>
+  </programme>
+<programme start="20261206214500 -0600" stop="20261206224500 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">¿Dónde está mi hija?</title>
+  </programme>
+<programme start="20261206224500 -0600" stop="20261206233000 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">El Día Menos Pensado</title>
+  </programme>
+<programme start="20261206233000 -0600" stop="20261206234500 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">TV tiempo final</title>
+  </programme>
+<programme start="20261206234500 -0600" stop="20261207001500 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">Sucupira</title>
+  </programme>
+<programme start="20261207001500 -0600" stop="20261207020000 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">El Medio Día</title>
+  </programme>
+<programme start="20261207020000 -0600" stop="20261207023000 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">Frutos del País</title>
+  </programme>
+<programme start="20261207023000 -0600" stop="20261207030000 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">Previa 24</title>
+  </programme>
+<programme start="20261207030000 -0600" stop="20261207050000 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">24 horas tu mañana</title>
+  </programme>
+<programme start="20261207050000 -0600" stop="20261207080000 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">Buenos Días a Todos</title>
+  </programme>
+<programme start="20261207080000 -0600" stop="20261207100000 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">El Medio Día</title>
+  </programme>
+<programme start="20261207100000 -0600" stop="20261207120000 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">24 horas al día</title>
+  </programme>
+<programme start="20261207120000 -0600" stop="20261207131500 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">Sucupira</title>
+  </programme>
+<programme start="20261207131500 -0600" stop="20261207143000 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">La promesa</title>
+  </programme>
+<programme start="20261207143000 -0600" stop="20261207160000 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">Caso Cerrado</title>
+  </programme>
+<programme start="20261207160000 -0600" stop="20261207180000 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">¡Ahora caigo!</title>
+  </programme>
+<programme start="20261207180000 -0600" stop="20261207193500 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">24 Horas Central</title>
+  </programme>
+<programme start="20261207193500 -0600" stop="20261207194000 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">TV Tiempo</title>
+  </programme>
+<programme start="20261207194000 -0600" stop="20261207214500 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">MasterChef Chile</title>
+  </programme>
+<programme start="20261207214500 -0600" stop="20261207224500 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">¿Dónde está mi hija?</title>
+  </programme>
+<programme start="20261207224500 -0600" stop="20261207233000 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">24 horas al cierre</title>
+  </programme>
+<programme start="20261207233000 -0600" stop="20261207234500 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">TV Tiempo Final</title>
+  </programme>
+<programme start="20261207234500 -0600" stop="20261208001500 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">Sucupira</title>
+  </programme>
+<programme start="20261208001500 -0600" stop="20261208020000 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">El Medio Día</title>
+  </programme>
+<programme start="20261208020000 -0600" stop="20261208030000 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">Frutos del País</title>
+  </programme>
+<programme start="20261208030000 -0600" stop="20261208050000 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">Chile Conectado</title>
+  </programme>
+<programme start="20261208050000 -0600" stop="20261208080000 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">Buenos Días a Todos</title>
+  </programme>
+<programme start="20261208080000 -0600" stop="20261208100000 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">El Medio Día</title>
+  </programme>
+<programme start="20261208100000 -0600" stop="20261208120000 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">24 Horas al Día</title>
+  </programme>
+<programme start="20261208120000 -0600" stop="20261208131500 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">Sucupira</title>
+  </programme>
+<programme start="20261208131500 -0600" stop="20261208143000 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">La promesa</title>
+  </programme>
+<programme start="20261208143000 -0600" stop="20261208160000 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">Caso Cerrado</title>
+  </programme>
+<programme start="20261208160000 -0600" stop="20261208180000 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">¡Ahora caigo!</title>
+  </programme>
+<programme start="20261208180000 -0600" stop="20261208193500 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">24 Horas Central</title>
+  </programme>
+<programme start="20261208193500 -0600" stop="20261208194000 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">TV tiempo</title>
+  </programme>
+<programme start="20261208194000 -0600" stop="20261208214500 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">MasterChef Chile</title>
+  </programme>
+<programme start="20261208214500 -0600" stop="20261208224500 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">¿Dónde está mi hija?</title>
+  </programme>
+<programme start="20261208224500 -0600" stop="20261208233000 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">El Día Menos Pensado</title>
+  </programme>
+<programme start="20261208233000 -0600" stop="20261208234500 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">TV tiempo final</title>
+  </programme>
+<programme start="20261208234500 -0600" stop="20261209001500 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">Sucupira</title>
+  </programme>
+<programme start="20261209001500 -0600" stop="20261209020000 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">El Medio Día</title>
+  </programme>
+<programme start="20261209020000 -0600" stop="20261209023000 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">Hora 24</title>
+  </programme>
+<programme start="20261209023000 -0600" stop="20261209030000 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">Previa 24</title>
+  </programme>
+<programme start="20261209030000 -0600" stop="20261209050000 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">24 horas tu mañana</title>
+  </programme>
+<programme start="20261209050000 -0600" stop="20261209080000 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">Buenos Días a Todos</title>
+  </programme>
+<programme start="20261209080000 -0600" stop="20261209100000 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">El Medio Día</title>
+  </programme>
+<programme start="20261209100000 -0600" stop="20261209120000 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">24 horas al día</title>
+  </programme>
+<programme start="20261209120000 -0600" stop="20261209131500 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">Sucupira</title>
+  </programme>
+<programme start="20261209131500 -0600" stop="20261209143000 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">La promesa</title>
+  </programme>
+<programme start="20261209143000 -0600" stop="20261209160000 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">Caso Cerrado</title>
+  </programme>
+<programme start="20261209160000 -0600" stop="20261209180000 -0600" channel="Canal.TVN.(Chile).cl">
+    <title lang="es">¡Ahora caigo!</title>
+  </programme>
+<programme start="20261206050000 -0600" stop="20261206100000 -0600" channel="Canal.Mega.(Chile).cl">
+    <title lang="es">Meganoticias</title>
+  </programme>
+<programme start="20261206100000 -0600" stop="20261206115500 -0600" channel="Canal.Mega.(Chile).cl">
+    <title lang="es">Meganoticias actualiza</title>
+  </programme>
+<programme start="20261206115500 -0600" stop="20261206120000 -0600" channel="Canal.Mega.(Chile).cl">
+    <title lang="es">El tiempo</title>
+  </programme>
+<programme start="20261206120000 -0600" stop="20261206140000 -0600" channel="Canal.Mega.(Chile).cl">
+    <title lang="es">De Paseo</title>
+  </programme>
+<programme start="20261206140000 -0600" stop="20261206153000 -0600" channel="Canal.Mega.(Chile).cl">
+    <title lang="es">Mega humor</title>
+  </programme>
+<programme start="20261206153000 -0600" stop="20261206170000 -0600" channel="Canal.Mega.(Chile).cl">
+    <title lang="es">Detras del Muro</title>
+  </programme>
+<programme start="20261206170000 -0600" stop="20261206195500 -0600" channel="Canal.Mega.(Chile).cl">
+    <title lang="es">Meganoticias Prime</title>
+  </programme>
+<programme start="20261206195500 -0600" stop="20261206200000 -0600" channel="Canal.Mega.(Chile).cl">
+    <title lang="es">El tiempo</title>
+  </programme>
+<programme start="20261206200000 -0600" stop="20261206210000 -0600" channel="Canal.Mega.(Chile).cl">
+    <title lang="es">Atrapados 133</title>
+  </programme>
+<programme start="20261206210000 -0600" stop="20261206233000 -0600" channel="Canal.Mega.(Chile).cl">
+    <title lang="es">¿Volverías con tu ex? 2 Lo mejor</title>
+  </programme>
+<programme start="20261206233000 -0600" stop="20261207010000 -0600" channel="Canal.Mega.(Chile).cl">
+    <title lang="es">Dale Play</title>
+  </programme>
+<programme start="20261207010000 -0600" stop="20261207024500 -0600" channel="Canal.Mega.(Chile).cl">
+    <title lang="es">Meganoticias</title>
+  </programme>
+<programme start="20261207024500 -0600" stop="20261207050000 -0600" channel="Canal.Mega.(Chile).cl">
+    <title lang="es">Meganoticias amanece</title>
+  </programme>
+<programme start="20261207050000 -0600" stop="20261207100000 -0600" channel="Canal.Mega.(Chile).cl">
+    <title lang="es">Mucho gusto</title>
+  </programme>
+<programme start="20261207100000 -0600" stop="20261207115500 -0600" channel="Canal.Mega.(Chile).cl">
+    <title lang="es">Meganoticias alerta</title>
+  </programme>
+<programme start="20261207115500 -0600" stop="20261207120000 -0600" channel="Canal.Mega.(Chile).cl">
+    <title lang="es">El tiempo</title>
+  </programme>
+<programme start="20261207120000 -0600" stop="20261207124500 -0600" channel="Canal.Mega.(Chile).cl">
+    <title lang="es">La hora de jugar</title>
+  </programme>
+<programme start="20261207124500 -0600" stop="20261207134500 -0600" channel="Canal.Mega.(Chile).cl">
+    <title lang="es">Carmen Gloria Fuerte y claro</title>
+  </programme>
+<programme start="20261207134500 -0600" stop="20261207142000 -0600" channel="Canal.Mega.(Chile).cl">
+    <title lang="es">La Baronesa</title>
+  </programme>
+<programme start="20261207142000 -0600" stop="20261207151500 -0600" channel="Canal.Mega.(Chile).cl">
+    <title lang="es">La Baronesa</title>
+  </programme>
+<programme start="20261207151500 -0600" stop="20261207170000 -0600" channel="Canal.Mega.(Chile).cl">
+    <title lang="es">Dale Play</title>
+  </programme>
+<programme start="20261207170000 -0600" stop="20261207181500 -0600" channel="Canal.Mega.(Chile).cl">
+    <title lang="es">Meganoticias Prime</title>
+  </programme>
+<programme start="20261207181500 -0600" stop="20261207182000 -0600" channel="Canal.Mega.(Chile).cl">
+    <title lang="es">El tiempo</title>
+  </programme>
+<programme start="20261207182000 -0600" stop="20261207191000 -0600" channel="Canal.Mega.(Chile).cl">
+    <title lang="es">Reunión de superados</title>
+  </programme>
+<programme start="20261207191000 -0600" stop="20261207200000 -0600" channel="Canal.Mega.(Chile).cl">
+    <title lang="es">Prohibida obsesión</title>
+  </programme>
+<programme start="20261207200000 -0600" stop="20261207214500 -0600" channel="Canal.Mega.(Chile).cl">
+    <title lang="es">¿Volverías con tu ex?</title>
+  </programme>
+<programme start="20261207214500 -0600" stop="20261207233000 -0600" channel="Canal.Mega.(Chile).cl">
+    <title lang="es">Dale Play</title>
+  </programme>
+<programme start="20261207233000 -0600" stop="20261208003000 -0600" channel="Canal.Mega.(Chile).cl">
+    <title lang="es">Reunión de superados</title>
+  </programme>
+<programme start="20261208003000 -0600" stop="20261208040000 -0600" channel="Canal.Mega.(Chile).cl">
+    <title lang="es">Meganoticias</title>
+  </programme>
+<programme start="20261208040000 -0600" stop="20261208050000 -0600" channel="Canal.Mega.(Chile).cl">
+    <title lang="es">Meganoticias amanece</title>
+  </programme>
+<programme start="20261208050000 -0600" stop="20261208100000 -0600" channel="Canal.Mega.(Chile).cl">
+    <title lang="es">Mucho gusto</title>
+  </programme>
+<programme start="20261208100000 -0600" stop="20261208124000 -0600" channel="Canal.Mega.(Chile).cl">
+    <title lang="es">Meganoticias Alerta</title>
+  </programme>
+<programme start="20261208124000 -0600" stop="20261208124500 -0600" channel="Canal.Mega.(Chile).cl">
+    <title lang="es">El tiempo</title>
+  </programme>
+<programme start="20261208124500 -0600" stop="20261208134500 -0600" channel="Canal.Mega.(Chile).cl">
+    <title lang="es">Carmen Gloria Fuerte y claro</title>
+  </programme>
+<programme start="20261208134500 -0600" stop="20261208142000 -0600" channel="Canal.Mega.(Chile).cl">
+    <title lang="es">La Baronesa</title>
+  </programme>
+<programme start="20261208142000 -0600" stop="20261208151500 -0600" channel="Canal.Mega.(Chile).cl">
+    <title lang="es">La Baronesa</title>
+  </programme>
+<programme start="20261208151500 -0600" stop="20261208170000 -0600" channel="Canal.Mega.(Chile).cl">
+    <title lang="es">Dale Play</title>
+  </programme>
+<programme start="20261208170000 -0600" stop="20261208181500 -0600" channel="Canal.Mega.(Chile).cl">
+    <title lang="es">Meganoticias Prime</title>
+  </programme>
+<programme start="20261208181500 -0600" stop="20261208182000 -0600" channel="Canal.Mega.(Chile).cl">
+    <title lang="es">El tiempo</title>
+  </programme>
+<programme start="20261208182000 -0600" stop="20261208191000 -0600" channel="Canal.Mega.(Chile).cl">
+    <title lang="es">Reunión de superados</title>
+  </programme>
+<programme start="20261208191000 -0600" stop="20261208200000 -0600" channel="Canal.Mega.(Chile).cl">
+    <title lang="es">Prohibida obsesión</title>
+  </programme>
+<programme start="20261208200000 -0600" stop="20261208213000 -0600" channel="Canal.Mega.(Chile).cl">
+    <title lang="es">¿Volverías con tu ex?</title>
+  </programme>
+<programme start="20261208213000 -0600" stop="20261208221500 -0600" channel="Canal.Mega.(Chile).cl">
+    <title lang="es">La hora de jugar</title>
+  </programme>
+<programme start="20261208221500 -0600" stop="20261209000000 -0600" channel="Canal.Mega.(Chile).cl">
+    <title lang="es">Dale Play</title>
+  </programme>
+<programme start="20261209000000 -0600" stop="20261209010000 -0600" channel="Canal.Mega.(Chile).cl">
+    <title lang="es">Reunión de superados</title>
+  </programme>
+<programme start="20261209010000 -0600" stop="20261209024500 -0600" channel="Canal.Mega.(Chile).cl">
+    <title lang="es">Meganoticias</title>
+  </programme>
+<programme start="20261209024500 -0600" stop="20261209050000 -0600" channel="Canal.Mega.(Chile).cl">
+    <title lang="es">Meganoticias amanece</title>
+  </programme>
+<programme start="20261209050000 -0600" stop="20261209100000 -0600" channel="Canal.Mega.(Chile).cl">
+    <title lang="es">Mucho gusto</title>
+  </programme>
+<programme start="20261209100000 -0600" stop="20261209115500 -0600" channel="Canal.Mega.(Chile).cl">
+    <title lang="es">Meganoticias alerta</title>
+  </programme>
+<programme start="20261209115500 -0600" stop="20261209120000 -0600" channel="Canal.Mega.(Chile).cl">
+    <title lang="es">El tiempo</title>
+  </programme>
+<programme start="20261209120000 -0600" stop="20261209124500 -0600" channel="Canal.Mega.(Chile).cl">
+    <title lang="es">La hora de jugar</title>
+  </programme>
+<programme start="20261209124500 -0600" stop="20261209134500 -0600" channel="Canal.Mega.(Chile).cl">
+    <title lang="es">Carmen Gloria Fuerte y claro</title>
+  </programme>
+<programme start="20261209134500 -0600" stop="20261209142000 -0600" channel="Canal.Mega.(Chile).cl">
+    <title lang="es">La Baronesa</title>
+  </programme>
+<programme start="20261209142000 -0600" stop="20261209151500 -0600" channel="Canal.Mega.(Chile).cl">
+    <title lang="es">La Baronesa</title>
+  </programme>
+<programme start="20261209151500 -0600" stop="20261209170000 -0600" channel="Canal.Mega.(Chile).cl">
+    <title lang="es">Dale Play</title>
+  </programme>
+<programme start="20261209170000 -0600" stop="20261209181500 -0600" channel="Canal.Mega.(Chile).cl">
+    <title lang="es">Meganoticias Prime</title>
+  </programme>
+<programme start="20261206001500 -0600" stop="20261206023000 -0600" channel="Canal.Chilevisión.(CHV).cl">
+    <title lang="es">Programación Trasnoche</title>
+  </programme>
+<programme start="20261206023000 -0600" stop="20261206040000 -0600" channel="Canal.Chilevisión.(CHV).cl">
+    <title lang="es">Sabingo A.M.</title>
+  </programme>
+<programme start="20261206040000 -0600" stop="20261206050000 -0600" channel="Canal.Chilevisión.(CHV).cl">
+    <title lang="es">Bolsillo</title>
+  </programme>
+<programme start="20261206050000 -0600" stop="20261206053000 -0600" channel="Canal.Chilevisión.(CHV).cl">
+    <title lang="es">Primera Página</title>
+  </programme>
+<programme start="20261206053000 -0600" stop="20261206100000 -0600" channel="Canal.Chilevisión.(CHV).cl">
+    <title lang="es">7 días</title>
+  </programme>
+<programme start="20261206100000 -0600" stop="20261206114500 -0600" channel="Canal.Chilevisión.(CHV).cl">
+    <title lang="es">Chilevisión Noticias Tarde</title>
+  </programme>
+<programme start="20261206114500 -0600" stop="20261206120000 -0600" channel="Canal.Chilevisión.(CHV).cl">
+    <title lang="es">Corp Gala</title>
+  </programme>
+<programme start="20261206120000 -0600" stop="20261206150000 -0600" channel="Canal.Chilevisión.(CHV).cl">
+    <title lang="es">Sabingo</title>
+  </programme>
+<programme start="20261206150000 -0600" stop="20261206160000 -0600" channel="Canal.Chilevisión.(CHV).cl">
+    <title lang="es">Sabingo</title>
+  </programme>
+<programme start="20261206160000 -0600" stop="20261206180000 -0600" channel="Canal.Chilevisión.(CHV).cl">
+    <title lang="es">Pasapalabra</title>
+  </programme>
+<programme start="20261206180000 -0600" stop="20261206194000 -0600" channel="Canal.Chilevisión.(CHV).cl">
+    <title lang="es">Chilevisión noticias central</title>
+  </programme>
+<programme start="20261206194000 -0600" stop="20261206214500 -0600" channel="Canal.Chilevisión.(CHV).cl">
+    <title lang="es">Fiebre de Canto</title>
+  </programme>
+<programme start="20261206214500 -0600" stop="20261206223000 -0600" channel="Canal.Chilevisión.(CHV).cl">
+    <title lang="es">El VAR de Fiebre de Canto</title>
+  </programme>
+<programme start="20261206223000 -0600" stop="20261207003000 -0600" channel="Canal.Chilevisión.(CHV).cl">
+    <title lang="es">La divina comida</title>
+  </programme>
+<programme start="20261207003000 -0600" stop="20261207023000 -0600" channel="Canal.Chilevisión.(CHV).cl">
+    <title lang="es">Programación Trasnoche</title>
+  </programme>
+<programme start="20261207023000 -0600" stop="20261207030000 -0600" channel="Canal.Chilevisión.(CHV).cl">
+    <title lang="es">Primera página</title>
+  </programme>
+<programme start="20261207030000 -0600" stop="20261207050000 -0600" channel="Canal.Chilevisión.(CHV).cl">
+    <title lang="es">Contigo CHV Noticias A.M.</title>
+  </programme>
+<programme start="20261207050000 -0600" stop="20261207100000 -0600" channel="Canal.Chilevisión.(CHV).cl">
+    <title lang="es">Contigo en la mañana</title>
+  </programme>
+<programme start="20261207100000 -0600" stop="20261207123000 -0600" channel="Canal.Chilevisión.(CHV).cl">
+    <title lang="es">Chilevisión noticias tarde</title>
+  </programme>
+<programme start="20261207123000 -0600" stop="20261207143000 -0600" channel="Canal.Chilevisión.(CHV).cl">
+    <title lang="es">Contigo en Directo</title>
+  </programme>
+<programme start="20261207143000 -0600" stop="20261207170000 -0600" channel="Canal.Chilevisión.(CHV).cl">
+    <title lang="es">Plan perfecto</title>
+  </programme>
+<programme start="20261207170000 -0600" stop="20261207194000 -0600" channel="Canal.Chilevisión.(CHV).cl">
+    <title lang="es">Chilevisión noticias central</title>
+  </programme>
+<programme start="20261207194000 -0600" stop="20261207214500 -0600" channel="Canal.Chilevisión.(CHV).cl">
+    <title lang="es">Fiebre de Canto</title>
+  </programme>
+<programme start="20261207214500 -0600" stop="20261207223000 -0600" channel="Canal.Chilevisión.(CHV).cl">
+    <title lang="es">El VAR de Fiebre de Canto</title>
+  </programme>
+<programme start="20261207223000 -0600" stop="20261207233000 -0600" channel="Canal.Chilevisión.(CHV).cl">
+    <title lang="es">Traicionada</title>
+  </programme>
+<programme start="20261207233000 -0600" stop="20261208023000 -0600" channel="Canal.Chilevisión.(CHV).cl">
+    <title lang="es">Programación Trasnoche</title>
+  </programme>
+<programme start="20261208023000 -0600" stop="20261208040000 -0600" channel="Canal.Chilevisión.(CHV).cl">
+    <title lang="es">Sabingo A.M.</title>
+  </programme>
+<programme start="20261208040000 -0600" stop="20261208050000 -0600" channel="Canal.Chilevisión.(CHV).cl">
+    <title lang="es">Contigo CHV Noticias A.M.</title>
+  </programme>
+<programme start="20261208050000 -0600" stop="20261208100000 -0600" channel="Canal.Chilevisión.(CHV).cl">
+    <title lang="es">Contigo en la mañana</title>
+  </programme>
+<programme start="20261208100000 -0600" stop="20261208123000 -0600" channel="Canal.Chilevisión.(CHV).cl">
+    <title lang="es">Chilevisión Noticias Tarde</title>
+  </programme>
+<programme start="20261208123000 -0600" stop="20261208143000 -0600" channel="Canal.Chilevisión.(CHV).cl">
+    <title lang="es">Contigo en directo</title>
+  </programme>
+<programme start="20261208143000 -0600" stop="20261208170000 -0600" channel="Canal.Chilevisión.(CHV).cl">
+    <title lang="es">Plan perfecto</title>
+  </programme>
+<programme start="20261208170000 -0600" stop="20261208194000 -0600" channel="Canal.Chilevisión.(CHV).cl">
+    <title lang="es">Chilevisión noticias central</title>
+  </programme>
+<programme start="20261208194000 -0600" stop="20261208214500 -0600" channel="Canal.Chilevisión.(CHV).cl">
+    <title lang="es">Fiebre de Canto</title>
+  </programme>
+<programme start="20261208214500 -0600" stop="20261208223000 -0600" channel="Canal.Chilevisión.(CHV).cl">
+    <title lang="es">El VAR de Fiebre de Canto</title>
+  </programme>
+<programme start="20261208223000 -0600" stop="20261208233000 -0600" channel="Canal.Chilevisión.(CHV).cl">
+    <title lang="es">Traicionada</title>
+  </programme>
+<programme start="20261208233000 -0600" stop="20261209023000 -0600" channel="Canal.Chilevisión.(CHV).cl">
+    <title lang="es">Programación Trasnoche</title>
+  </programme>
+<programme start="20261209023000 -0600" stop="20261209030000 -0600" channel="Canal.Chilevisión.(CHV).cl">
+    <title lang="es">Primera Página</title>
+  </programme>
+<programme start="20261209030000 -0600" stop="20261209050000 -0600" channel="Canal.Chilevisión.(CHV).cl">
+    <title lang="es">Contigo CHV Noticias A.M.</title>
+  </programme>
+<programme start="20261209050000 -0600" stop="20261209100000 -0600" channel="Canal.Chilevisión.(CHV).cl">
+    <title lang="es">Contigo en la mañana</title>
+  </programme>
+<programme start="20261209100000 -0600" stop="20261209123000 -0600" channel="Canal.Chilevisión.(CHV).cl">
+    <title lang="es">Chilevisión noticias tarde</title>
+  </programme>
+<programme start="20261209123000 -0600" stop="20261209143000 -0600" channel="Canal.Chilevisión.(CHV).cl">
+    <title lang="es">Contigo en Directo</title>
+  </programme>
+<programme start="20261209143000 -0600" stop="20261209163000 -0600" channel="Canal.Chilevisión.(CHV).cl">
+    <title lang="es">Plan perfecto</title>
+  </programme>
+<programme start="20261209163000 -0600" stop="20261209173000 -0600" channel="Canal.Chilevisión.(CHV).cl">
+    <title lang="es">Apertura Casa de Cristal Gran Hermano</title>
+  </programme>
+<programme start="20261209173000 -0600" stop="20261209194000 -0600" channel="Canal.Chilevisión.(CHV).cl">
+    <title lang="es">Chilevisión noticias central</title>
+  </programme>
+<programme start="20261206004500 -0600" stop="20261206021500 -0600" channel="Canal.13.de.Chile.cl">
+    <title lang="es">Qué dice el público</title>
+  </programme>
+<programme start="20261206021500 -0600" stop="20261206034000 -0600" channel="Canal.13.de.Chile.cl">
+    <title lang="es">T13 en vivo</title>
+  </programme>
+<programme start="20261206034000 -0600" stop="20261206041000 -0600" channel="Canal.13.de.Chile.cl">
+    <title lang="es">La gracia de viajar</title>
+  </programme>
+<programme start="20261206041000 -0600" stop="20261206050000 -0600" channel="Canal.13.de.Chile.cl">
+    <title lang="es">City Tour</title>
+  </programme>
+<programme start="20261206050000 -0600" stop="20261206060000 -0600" channel="Canal.13.de.Chile.cl">
+    <title lang="es">Santa Misa</title>
+  </programme>
+<programme start="20261206060000 -0600" stop="20261206073000 -0600" channel="Canal.13.de.Chile.cl">
+    <title lang="es">Teletrece</title>
+    <sub-title lang="es">a la hora</sub-title>
+  </programme>
+<programme start="20261206073000 -0600" stop="20261206093000 -0600" channel="Canal.13.de.Chile.cl">
+    <title lang="es">Mesa central</title>
+  </programme>
+<programme start="20261206093000 -0600" stop="20261206113000 -0600" channel="Canal.13.de.Chile.cl">
+    <title lang="es">Teletrece</title>
+    <sub-title lang="es">Tarde</sub-title>
+  </programme>
+<programme start="20261206113000 -0600" stop="20261206135500 -0600" channel="Canal.13.de.Chile.cl">
+    <title lang="es">El triunfo del espíritu</title>
+  </programme>
+<programme start="20261206135500 -0600" stop="20261206160500 -0600" channel="Canal.13.de.Chile.cl">
+    <title lang="es">Misión Imposible</title>
+  </programme>
+<programme start="20261206160500 -0600" stop="20261206180000 -0600" channel="Canal.13.de.Chile.cl">
+    <title lang="es">Lugares que hablan</title>
+  </programme>
+<programme start="20261206180000 -0600" stop="20261206193000 -0600" channel="Canal.13.de.Chile.cl">
+    <title lang="es">Teletrece</title>
+    <sub-title lang="es">Noticias</sub-title>
+  </programme>
+<programme start="20261206193000 -0600" stop="20261206194000 -0600" channel="Canal.13.de.Chile.cl">
+    <title lang="es">El tiempo</title>
+  </programme>
+<programme start="20261206194000 -0600" stop="20261206213000 -0600" channel="Canal.13.de.Chile.cl">
+    <title lang="es">Socios por el mundo Mediterráneo</title>
+  </programme>
+<programme start="20261206213000 -0600" stop="20261206225500 -0600" channel="Canal.13.de.Chile.cl">
+    <title lang="es">Socios por Chile</title>
+  </programme>
+<programme start="20261206225500 -0600" stop="20261207010000 -0600" channel="Canal.13.de.Chile.cl">
+    <title lang="es">Vertigo</title>
+  </programme>
+<programme start="20261207010000 -0600" stop="20261207020000 -0600" channel="Canal.13.de.Chile.cl">
+    <title lang="es">Tu día</title>
+  </programme>
+<programme start="20261207020000 -0600" stop="20261207030000 -0600" channel="Canal.13.de.Chile.cl">
+    <title lang="es">Infórmate en un 3x3</title>
+  </programme>
+<programme start="20261207030000 -0600" stop="20261207045000 -0600" channel="Canal.13.de.Chile.cl">
+    <title lang="es">Teletrece</title>
+    <sub-title lang="es">A.M</sub-title>
+  </programme>
+<programme start="20261207045000 -0600" stop="20261207100000 -0600" channel="Canal.13.de.Chile.cl">
+    <title lang="es">Tu día</title>
+  </programme>
+<programme start="20261207100000 -0600" stop="20261207123000 -0600" channel="Canal.13.de.Chile.cl">
+    <title lang="es">Teletrece</title>
+    <sub-title lang="es">Tarde</sub-title>
+  </programme>
+<programme start="20261207123000 -0600" stop="20261207124000 -0600" channel="Canal.13.de.Chile.cl">
+    <title lang="es">El tiempo</title>
+  </programme>
+<programme start="20261207124000 -0600" stop="20261207135000 -0600" channel="Canal.13.de.Chile.cl">
+    <title lang="es">Tres Gracias</title>
+  </programme>
+<programme start="20261207135000 -0600" stop="20261207161000 -0600" channel="Canal.13.de.Chile.cl">
+    <title lang="es">Alfombra Roja</title>
+  </programme>
+<programme start="20261207161000 -0600" stop="20261207180000 -0600" channel="Canal.13.de.Chile.cl">
+    <title lang="es">Qué dice Chile</title>
+  </programme>
+<programme start="20261207180000 -0600" stop="20261207193000 -0600" channel="Canal.13.de.Chile.cl">
+    <title lang="es">Teletrece</title>
+    <sub-title lang="es">Noticias</sub-title>
+  </programme>
+<programme start="20261207193000 -0600" stop="20261207194000 -0600" channel="Canal.13.de.Chile.cl">
+    <title lang="es">El tiempo</title>
+  </programme>
+<programme start="20261207194000 -0600" stop="20261207220000 -0600" channel="Canal.13.de.Chile.cl">
+    <title lang="es">Vértigo extremo</title>
+  </programme>
+<programme start="20261207220000 -0600" stop="20261207233000 -0600" channel="Canal.13.de.Chile.cl">
+    <title lang="es">Tres Gracias</title>
+  </programme>
+<programme start="20261207233000 -0600" stop="20261208003000 -0600" channel="Canal.13.de.Chile.cl">
+    <title lang="es">Teletrece</title>
+    <sub-title lang="es">Noche</sub-title>
+  </programme>
+<programme start="20261208003000 -0600" stop="20261208030000 -0600" channel="Canal.13.de.Chile.cl">
+    <title lang="es">Tu día</title>
+  </programme>
+<programme start="20261208030000 -0600" stop="20261208040000 -0600" channel="Canal.13.de.Chile.cl">
+    <title lang="es">Lugares que hablan</title>
+  </programme>
+<programme start="20261208040000 -0600" stop="20261208050000 -0600" channel="Canal.13.de.Chile.cl">
+    <title lang="es">Teletrece</title>
+    <sub-title lang="es">A.M</sub-title>
+  </programme>
+<programme start="20261208050000 -0600" stop="20261208100000 -0600" channel="Canal.13.de.Chile.cl">
+    <title lang="es">Tu día</title>
+  </programme>
+<programme start="20261208100000 -0600" stop="20261208123000 -0600" channel="Canal.13.de.Chile.cl">
+    <title lang="es">Teletrece</title>
+    <sub-title lang="es">Tarde</sub-title>
+  </programme>
+<programme start="20261208123000 -0600" stop="20261208124000 -0600" channel="Canal.13.de.Chile.cl">
+    <title lang="es">El tiempo</title>
+  </programme>
+<programme start="20261208124000 -0600" stop="20261208135000 -0600" channel="Canal.13.de.Chile.cl">
+    <title lang="es">Tres Gracias</title>
+  </programme>
+<programme start="20261208135000 -0600" stop="20261208160000 -0600" channel="Canal.13.de.Chile.cl">
+    <title lang="es">Alfombra Roja</title>
+  </programme>
+<programme start="20261208160000 -0600" stop="20261208180000 -0600" channel="Canal.13.de.Chile.cl">
+    <title lang="es">Qué dice Chile</title>
+  </programme>
+<programme start="20261208180000 -0600" stop="20261208193000 -0600" channel="Canal.13.de.Chile.cl">
+    <title lang="es">Teletrece</title>
+    <sub-title lang="es">Noticias</sub-title>
+  </programme>
+<programme start="20261208193000 -0600" stop="20261208194000 -0600" channel="Canal.13.de.Chile.cl">
+    <title lang="es">El tiempo</title>
+  </programme>
+<programme start="20261208194000 -0600" stop="20261208213500 -0600" channel="Canal.13.de.Chile.cl">
+    <title lang="es">Biografías</title>
+  </programme>
+<programme start="20261208213500 -0600" stop="20261208224500 -0600" channel="Canal.13.de.Chile.cl">
+    <title lang="es">El clan, en busca de la aventura</title>
+  </programme>
+<programme start="20261208224500 -0600" stop="20261209000000 -0600" channel="Canal.13.de.Chile.cl">
+    <title lang="es">Tres Gracias</title>
+  </programme>
+<programme start="20261209000000 -0600" stop="20261209020000 -0600" channel="Canal.13.de.Chile.cl">
+    <title lang="es">Tu día</title>
+  </programme>
+<programme start="20261209020000 -0600" stop="20261209030000 -0600" channel="Canal.13.de.Chile.cl">
+    <title lang="es">Infórmate en un 3x3</title>
+  </programme>
+<programme start="20261209030000 -0600" stop="20261209045000 -0600" channel="Canal.13.de.Chile.cl">
+    <title lang="es">Teletrece</title>
+    <sub-title lang="es">A.M</sub-title>
+  </programme>
+<programme start="20261209045000 -0600" stop="20261209100000 -0600" channel="Canal.13.de.Chile.cl">
+    <title lang="es">Tu día</title>
+  </programme>
+<programme start="20261209100000 -0600" stop="20261209123000 -0600" channel="Canal.13.de.Chile.cl">
+    <title lang="es">Teletrece</title>
+    <sub-title lang="es">Tarde</sub-title>
+  </programme>
+<programme start="20261209123000 -0600" stop="20261209124000 -0600" channel="Canal.13.de.Chile.cl">
+    <title lang="es">El tiempo</title>
+  </programme>
+<programme start="20261209124000 -0600" stop="20261209135000 -0600" channel="Canal.13.de.Chile.cl">
+    <title lang="es">Tres Gracias</title>
+  </programme>
+<programme start="20261209135000 -0600" stop="20261209160000 -0600" channel="Canal.13.de.Chile.cl">
+    <title lang="es">Alfombra Roja</title>
+  </programme>
+<programme start="20261209160000 -0600" stop="20261209180000 -0600" channel="Canal.13.de.Chile.cl">
+    <title lang="es">Qué dice Chile</title>
+  </programme>
+<programme start="20261206003000 -0600" stop="20261206010000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Horas a la Hora</title>
+  </programme>
+<programme start="20261206010000 -0600" stop="20261206013000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Horas a la Hora</title>
+  </programme>
+<programme start="20261206013000 -0600" stop="20261206020000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Horas a la Hora</title>
+  </programme>
+<programme start="20261206020000 -0600" stop="20261206023000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Horas a la Hora</title>
+  </programme>
+<programme start="20261206023000 -0600" stop="20261206030000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Horas a la Hora</title>
+  </programme>
+<programme start="20261206030000 -0600" stop="20261206033000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Horas a la Hora</title>
+  </programme>
+<programme start="20261206033000 -0600" stop="20261206040000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Horas a la Hora</title>
+  </programme>
+<programme start="20261206040000 -0600" stop="20261206043000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Horas a la Hora</title>
+  </programme>
+<programme start="20261206043000 -0600" stop="20261206050000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Horas a la Hora</title>
+  </programme>
+<programme start="20261206050000 -0600" stop="20261206053000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Horas a la Hora</title>
+  </programme>
+<programme start="20261206053000 -0600" stop="20261206060000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">Reporte minero y energético</title>
+  </programme>
+<programme start="20261206060000 -0600" stop="20261206080000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Horas a la Hora</title>
+  </programme>
+<programme start="20261206080000 -0600" stop="20261206091500 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">El país que queremos</title>
+  </programme>
+<programme start="20261206091500 -0600" stop="20261206100000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Horas a la Hora</title>
+  </programme>
+<programme start="20261206100000 -0600" stop="20261206120000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Tarde</title>
+  </programme>
+<programme start="20261206120000 -0600" stop="20261206123000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">Mirada Económica</title>
+  </programme>
+<programme start="20261206123000 -0600" stop="20261206124500 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Cuadros</title>
+  </programme>
+<programme start="20261206124500 -0600" stop="20261206130000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">Entrevistas 24</title>
+  </programme>
+<programme start="20261206130000 -0600" stop="20261206140000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Horas a la Hora</title>
+  </programme>
+<programme start="20261206140000 -0600" stop="20261206143000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">¿Cuál es tu huella?</title>
+  </programme>
+<programme start="20261206143000 -0600" stop="20261206153000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Horas a la Hora</title>
+  </programme>
+<programme start="20261206153000 -0600" stop="20261206163000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">Sin miedo</title>
+  </programme>
+<programme start="20261206163000 -0600" stop="20261206170000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Horas a la Hora</title>
+  </programme>
+<programme start="20261206170000 -0600" stop="20261206173000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Horas Deportes</title>
+  </programme>
+<programme start="20261206173000 -0600" stop="20261206180000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Horas a la Hora</title>
+  </programme>
+<programme start="20261206180000 -0600" stop="20261206193000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Horas Central</title>
+  </programme>
+<programme start="20261206193000 -0600" stop="20261206210000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">Estado Nacional</title>
+  </programme>
+<programme start="20261206210000 -0600" stop="20261206213000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Horas a la Hora</title>
+  </programme>
+<programme start="20261206213000 -0600" stop="20261206220000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Horas a la Hora</title>
+  </programme>
+<programme start="20261206220000 -0600" stop="20261206223000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Horas a la Hora</title>
+  </programme>
+<programme start="20261206223000 -0600" stop="20261206230000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Horas a la Hora</title>
+  </programme>
+<programme start="20261206230000 -0600" stop="20261206233000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Horas a la Hora</title>
+  </programme>
+<programme start="20261206233000 -0600" stop="20261207000000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Horas a la Hora</title>
+  </programme>
+<programme start="20261207000000 -0600" stop="20261207003000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Horas a la Hora</title>
+  </programme>
+<programme start="20261207003000 -0600" stop="20261207010000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Horas a la Hora</title>
+  </programme>
+<programme start="20261207010000 -0600" stop="20261207013000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Horas a la Hora</title>
+  </programme>
+<programme start="20261207013000 -0600" stop="20261207020000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Horas a la Hora</title>
+  </programme>
+<programme start="20261207020000 -0600" stop="20261207023000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Horas a la Hora</title>
+  </programme>
+<programme start="20261207023000 -0600" stop="20261207030000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Horas a la Hora</title>
+  </programme>
+<programme start="20261207030000 -0600" stop="20261207033000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">Previa 24</title>
+  </programme>
+<programme start="20261207033000 -0600" stop="20261207050000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 AM</title>
+  </programme>
+<programme start="20261207050000 -0600" stop="20261207053000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">Mirada Económica</title>
+  </programme>
+<programme start="20261207053000 -0600" stop="20261207080000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">Mañana informativa</title>
+  </programme>
+<programme start="20261207080000 -0600" stop="20261207081500 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">Entrevistas 24</title>
+  </programme>
+<programme start="20261207081500 -0600" stop="20261207093000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">Mañana Informativa</title>
+  </programme>
+<programme start="20261207093000 -0600" stop="20261207100000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">Más motor</title>
+  </programme>
+<programme start="20261207100000 -0600" stop="20261207120000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Tarde</title>
+  </programme>
+<programme start="20261207120000 -0600" stop="20261207121500 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">La semana</title>
+  </programme>
+<programme start="20261207121500 -0600" stop="20261207124500 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">El especialista responde</title>
+  </programme>
+<programme start="20261207124500 -0600" stop="20261207133000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Horas a la Hora</title>
+  </programme>
+<programme start="20261207133000 -0600" stop="20261207150000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">Noticias 24</title>
+  </programme>
+<programme start="20261207150000 -0600" stop="20261207160000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">Noticias 24</title>
+  </programme>
+<programme start="20261207160000 -0600" stop="20261207171500 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">Noticias 24</title>
+  </programme>
+<programme start="20261207171500 -0600" stop="20261207180000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">Sin miedo</title>
+  </programme>
+<programme start="20261207180000 -0600" stop="20261207194500 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Horas Central</title>
+  </programme>
+<programme start="20261207194500 -0600" stop="20261207200000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">Entrevistas 24</title>
+  </programme>
+<programme start="20261207200000 -0600" stop="20261207210000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">Vía Pública</title>
+  </programme>
+<programme start="20261207210000 -0600" stop="20261207220000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Horas a la Hora</title>
+  </programme>
+<programme start="20261207220000 -0600" stop="20261207223000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">Medianoche</title>
+  </programme>
+<programme start="20261207223000 -0600" stop="20261207230000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Horas a la Hora</title>
+  </programme>
+<programme start="20261207230000 -0600" stop="20261207233000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Horas a la Hora</title>
+  </programme>
+<programme start="20261207233000 -0600" stop="20261208000000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Horas a la Hora</title>
+  </programme>
+<programme start="20261208000000 -0600" stop="20261208003000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Horas a la Hora</title>
+  </programme>
+<programme start="20261208003000 -0600" stop="20261208010000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Horas a la Hora</title>
+  </programme>
+<programme start="20261208010000 -0600" stop="20261208013000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Horas a la Hora</title>
+  </programme>
+<programme start="20261208013000 -0600" stop="20261208020000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Horas a la Hora</title>
+  </programme>
+<programme start="20261208020000 -0600" stop="20261208023000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Horas a la Hora</title>
+  </programme>
+<programme start="20261208023000 -0600" stop="20261208030000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Horas a la Hora</title>
+  </programme>
+<programme start="20261208030000 -0600" stop="20261208033000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">Previa 24</title>
+  </programme>
+<programme start="20261208033000 -0600" stop="20261208050000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 AM</title>
+  </programme>
+<programme start="20261208050000 -0600" stop="20261208053000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">El especialista responde</title>
+  </programme>
+<programme start="20261208053000 -0600" stop="20261208080000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">Mañana informativa</title>
+  </programme>
+<programme start="20261208080000 -0600" stop="20261208081500 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">Entrevistas 24</title>
+  </programme>
+<programme start="20261208081500 -0600" stop="20261208093000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">Mañana Informativa</title>
+  </programme>
+<programme start="20261208093000 -0600" stop="20261208100000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">Vía Pública</title>
+  </programme>
+<programme start="20261208100000 -0600" stop="20261208120000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Tarde</title>
+  </programme>
+<programme start="20261208120000 -0600" stop="20261208121500 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Cuadros</title>
+  </programme>
+<programme start="20261208121500 -0600" stop="20261208124500 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">¿Cuál es tu huella?</title>
+  </programme>
+<programme start="20261208124500 -0600" stop="20261208133000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Horas a la Hora</title>
+  </programme>
+<programme start="20261208133000 -0600" stop="20261208150000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">Noticias 24</title>
+  </programme>
+<programme start="20261208150000 -0600" stop="20261208160000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">Noticias 24</title>
+  </programme>
+<programme start="20261208160000 -0600" stop="20261208171500 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">Noticias 24</title>
+  </programme>
+<programme start="20261208171500 -0600" stop="20261208180000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">Sin miedo</title>
+  </programme>
+<programme start="20261208180000 -0600" stop="20261208194500 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Horas Central</title>
+  </programme>
+<programme start="20261208194500 -0600" stop="20261208200000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">Entrevistas 24</title>
+  </programme>
+<programme start="20261208200000 -0600" stop="20261208210000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">Vía Pública</title>
+  </programme>
+<programme start="20261208210000 -0600" stop="20261208220000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Horas a la Hora</title>
+  </programme>
+<programme start="20261208220000 -0600" stop="20261208223000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">Medianoche</title>
+  </programme>
+<programme start="20261208223000 -0600" stop="20261208230000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Horas a la Hora</title>
+  </programme>
+<programme start="20261208230000 -0600" stop="20261208233000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Horas a la Hora</title>
+  </programme>
+<programme start="20261208233000 -0600" stop="20261209000000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Horas a la Hora</title>
+  </programme>
+<programme start="20261209000000 -0600" stop="20261209003000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Horas a la Hora</title>
+  </programme>
+<programme start="20261209003000 -0600" stop="20261209010000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Horas a la Hora</title>
+  </programme>
+<programme start="20261209010000 -0600" stop="20261209013000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Horas a la Hora</title>
+  </programme>
+<programme start="20261209013000 -0600" stop="20261209020000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Horas a la Hora</title>
+  </programme>
+<programme start="20261209020000 -0600" stop="20261209023000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Horas a la Hora</title>
+  </programme>
+<programme start="20261209023000 -0600" stop="20261209030000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Horas a la Hora</title>
+  </programme>
+<programme start="20261209030000 -0600" stop="20261209033000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">Previa 24</title>
+  </programme>
+<programme start="20261209033000 -0600" stop="20261209050000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 AM</title>
+  </programme>
+<programme start="20261209050000 -0600" stop="20261209053000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">Reporte minero y energético</title>
+  </programme>
+<programme start="20261209053000 -0600" stop="20261209080000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">Mañana informativa</title>
+  </programme>
+<programme start="20261209080000 -0600" stop="20261209081500 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">Entrevistas 24</title>
+  </programme>
+<programme start="20261209081500 -0600" stop="20261209093000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">Mañana Informativa</title>
+  </programme>
+<programme start="20261209093000 -0600" stop="20261209100000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">Vía Pública</title>
+  </programme>
+<programme start="20261209100000 -0600" stop="20261209120000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Tarde</title>
+  </programme>
+<programme start="20261209120000 -0600" stop="20261209121500 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">Sonidos</title>
+  </programme>
+<programme start="20261209121500 -0600" stop="20261209133000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">24 Horas a la Hora</title>
+  </programme>
+<programme start="20261209133000 -0600" stop="20261209150000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">Noticias 24</title>
+  </programme>
+<programme start="20261209150000 -0600" stop="20261209160000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">Noticias 24</title>
+  </programme>
+<programme start="20261209160000 -0600" stop="20261209171500 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">Noticias 24</title>
+  </programme>
+<programme start="20261209171500 -0600" stop="20261209180000 -0600" channel="Canal.24.Horas.(Chile).cl">
+    <title lang="es">Sin miedo</title>
+  </programme>
+<programme start="20261206053000 -0500" stop="20261206064500 -0500" channel="TV.Chile.cl">
+    <title lang="en">Programa pagado</title>
+    <desc lang="en">Programa que muestra diversos productos para la venta.</desc>
+    <category lang="en">Paid Program</category>
+    <category lang="en">Shopping</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p459763_b_v12_bc.jpg" />
+    <previously-shown />
+    <rating system="MPAA">
+      <value>TVG</value>
+    </rating>
+  </programme>
+<programme start="20261206064500 -0500" stop="20261206094500 -0500" channel="TV.Chile.cl">
+    <title lang="en">Ciclismo UCI America Tour</title>
+    <sub-title lang="en">Vuelta Ciclista Internacional del Biobío: Etapa 5</sub-title>
+    <desc lang="en">Acción de la etapa 5 de la Vuelta Ciclista Internacional del Biobío. Recorrido de 108 km a lo largo del Circuito urbano de Concepción.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Cycling</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p26333756_st_v8_aa.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261206094500 -0500" stop="20261206104500 -0500" channel="TV.Chile.cl">
+    <title lang="en">Mamá por siempre</title>
+    <desc lang="en">Espacio de conversación, risas y anécdotas sobre maternidad y paternidad.</desc>
+    <category lang="en">Talk Shows</category>
+    <category lang="en">News Magazine</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p32856778_b_v7_aa.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261206104500 -0500" stop="20261206114500 -0500" channel="TV.Chile.cl">
+    <title lang="en">Chile conectado</title>
+    <desc lang="en">Un espacio dedicado a mostrar la riqueza de la tierra, su gente y su patrimonio, y potenciar la descentralización con un claro foco en las regiones de Chile.</desc>
+    <category lang="en">Travel</category>
+    <category lang="en">Documentary</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p352734_b_v8_aa.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261206114500 -0500" stop="20261206133000 -0500" channel="TV.Chile.cl">
+    <title lang="en">24 Tarde</title>
+    <desc lang="en">La información más relevante a nivel internacional, nacional y regional.</desc>
+    <category lang="en">News</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p319697_b_v11_ab.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261206133000 -0500" stop="20261206140000 -0500" channel="TV.Chile.cl">
+    <title lang="en">Programa pagado</title>
+    <desc lang="en">Programa que muestra diversos productos para la venta.</desc>
+    <category lang="en">Paid Program</category>
+    <category lang="en">Shopping</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p459763_b_v12_bc.jpg" />
+    <previously-shown />
+    <rating system="MPAA">
+      <value>TVG</value>
+    </rating>
+  </programme>
+<programme start="20261206140000 -0500" stop="20261206143000 -0500" channel="TV.Chile.cl">
+    <title lang="en">Programa pagado</title>
+    <desc lang="en">Programa que muestra diversos productos para la venta.</desc>
+    <category lang="en">Paid Program</category>
+    <category lang="en">Shopping</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p459763_b_v12_bc.jpg" />
+    <previously-shown />
+    <rating system="MPAA">
+      <value>TVG</value>
+    </rating>
+  </programme>
+<programme start="20261206143000 -0500" stop="20261206153000 -0500" channel="TV.Chile.cl">
+    <title lang="en">Chile circular</title>
+    <desc lang="en">Un viaje por diversas regiones de Chile para visibilizar los conflictos medioambientales de cada localidad y buscar soluciones sostenibles desde la ciencia, la tecnología y la comunidad.</desc>
+    <category lang="en">Environmental</category>
+    <category lang="en">Local</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p30903330_b_v11_ab.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261206153000 -0500" stop="20261206163000 -0500" channel="TV.Chile.cl">
+    <title lang="en">Lleve de lo bueno</title>
+    <desc lang="en">Rescatando y valorando la identidad de la comida chilena, descubriendo los productos esenciales y conociendo diferentes localidades para saber sobre los procesos de extracción y cosecha de insumos tradicionales.</desc>
+    <category lang="en">Travel</category>
+    <category lang="en">Food</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p13263981_b_v8_ab.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261206163000 -0500" stop="20261206170000 -0500" channel="TV.Chile.cl">
+    <title lang="en">Chile conectado con el mundo</title>
+    <desc lang="en">Eduardo Fuentes vive un increíble viaje por tres provincias de China para conocer su cultura, gastronomía y su gente.</desc>
+    <category lang="en">Travel</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p31945902_b_v8_aa.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261206170000 -0500" stop="20261206190000 -0500" channel="TV.Chile.cl">
+    <title lang="en">Pampa Ilusión</title>
+    <desc lang="en">Una apasionada historia donde el amor no respeta tradiciones y suele quebrar con los esquemas de la época, todo ello enmarcado en la salitrera chilena Pampa Ilusión.</desc>
+    <credits>
+      <actor>Claudia di Girolamo</actor>
+      <actor>Francisco Reyes</actor>
+      <actor>Héctor Noguera</actor>
+    </credits>
+    <category lang="en">Soaps</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p460092_b_v8_ab.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261206190000 -0500" stop="20261206203000 -0500" channel="TV.Chile.cl">
+    <title lang="en">24 horas central</title>
+    <desc lang="en">La información de mayor importancia internacional, nacional y regional.</desc>
+    <category lang="en">News</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p543003_b_v8_aa.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261206203000 -0500" stop="20261206214000 -0500" channel="TV.Chile.cl">
+    <title lang="en">Retro</title>
+    <desc lang="en">Un programa que hará un reencuentro a una variedad de series que quedaron plasmadas en la memoria de los televidentes.</desc>
+    <category lang="en">Regular</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p13212043_b_v8_aa.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261206214000 -0500" stop="20261206224500 -0500" channel="TV.Chile.cl">
+    <title lang="en">Retro</title>
+    <desc lang="en">Un programa que hará un reencuentro a una variedad de series que quedaron plasmadas en la memoria de los televidentes.</desc>
+    <category lang="en">Regular</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p13212043_b_v8_aa.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261206224500 -0500" stop="20261206234500 -0500" channel="TV.Chile.cl">
+    <title lang="en">Chile circular</title>
+    <desc lang="en">Un viaje por diversas regiones de Chile para visibilizar los conflictos medioambientales de cada localidad y buscar soluciones sostenibles desde la ciencia, la tecnología y la comunidad.</desc>
+    <category lang="en">Environmental</category>
+    <category lang="en">Local</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p30903330_b_v11_ab.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261206234500 -0500" stop="20261207004500 -0500" channel="TV.Chile.cl">
+    <title lang="en">Lleve de lo bueno</title>
+    <desc lang="en">Rescatando y valorando la identidad de la comida chilena, descubriendo los productos esenciales y conociendo diferentes localidades para saber sobre los procesos de extracción y cosecha de insumos tradicionales.</desc>
+    <category lang="en">Travel</category>
+    <category lang="en">Food</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p13263981_b_v8_ab.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261207004500 -0500" stop="20261207024500 -0500" channel="TV.Chile.cl">
+    <title lang="en">Pampa Ilusión</title>
+    <desc lang="en">Una apasionada historia donde el amor no respeta tradiciones y suele quebrar con los esquemas de la época, todo ello enmarcado en la salitrera chilena Pampa Ilusión.</desc>
+    <credits>
+      <actor>Claudia di Girolamo</actor>
+      <actor>Francisco Reyes</actor>
+      <actor>Héctor Noguera</actor>
+    </credits>
+    <category lang="en">Soaps</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p460092_b_v8_ab.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261207024500 -0500" stop="20261207040000 -0500" channel="TV.Chile.cl">
+    <title lang="en">Retro</title>
+    <desc lang="en">Un programa que hará un reencuentro a una variedad de series que quedaron plasmadas en la memoria de los televidentes.</desc>
+    <category lang="en">Regular</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p13212043_b_v8_aa.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261207040000 -0500" stop="20261207054500 -0500" channel="TV.Chile.cl">
+    <title lang="en">24 AM</title>
+    <desc lang="en">Repaso de los hechos que marcaron la noche y la madrugada de Chile y el mundo.</desc>
+    <category lang="en">News</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p16604593_b_v8_af.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261207054500 -0500" stop="20261207084500 -0500" channel="TV.Chile.cl">
+    <title lang="en">Buenos días a todos</title>
+    <desc lang="en">Programa matutino con temas de actualidad y del espectáculo chileno, concursos y entretenimiento.</desc>
+    <credits>
+      <actor>Julian Elfenbein</actor>
+    </credits>
+    <category lang="en">News Magazine</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p345456_b_v8_af.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261207084500 -0500" stop="20261207110000 -0500" channel="TV.Chile.cl">
+    <title lang="en">El Medio Día</title>
+    <desc lang="en">El entretenimiento tiene un nuevo espacio en un programa lleno de humor, música, cocina, historias de sueños y emprendimientos.</desc>
+    <category lang="en">Performing Arts</category>
+    <category lang="en">Variety</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p29613717_b_v8_ab.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261207110000 -0500" stop="20261207130000 -0500" channel="TV.Chile.cl">
+    <title lang="en">24 Tarde</title>
+    <desc lang="en">La información más relevante a nivel internacional, nacional y regional.</desc>
+    <category lang="en">News</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p319697_b_v11_ab.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261207130000 -0500" stop="20261207140000 -0500" channel="TV.Chile.cl">
+    <title lang="en">Chile circular</title>
+    <desc lang="en">Un viaje por diversas regiones de Chile para visibilizar los conflictos medioambientales de cada localidad y buscar soluciones sostenibles desde la ciencia, la tecnología y la comunidad.</desc>
+    <category lang="en">Environmental</category>
+    <category lang="en">Local</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p30903330_b_v11_ab.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261207140000 -0500" stop="20261207160000 -0500" channel="TV.Chile.cl">
+    <title lang="en">El Medio Día</title>
+    <desc lang="en">El entretenimiento tiene un nuevo espacio en un programa lleno de humor, música, cocina, historias de sueños y emprendimientos.</desc>
+    <category lang="en">Performing Arts</category>
+    <category lang="en">Variety</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p29613717_b_v8_ab.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261207160000 -0500" stop="20261207163000 -0500" channel="TV.Chile.cl">
+    <title lang="en">Programa pagado</title>
+    <desc lang="en">Programa que muestra diversos productos para la venta.</desc>
+    <category lang="en">Paid Program</category>
+    <category lang="en">Shopping</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p459763_b_v12_bc.jpg" />
+    <previously-shown />
+    <rating system="MPAA">
+      <value>TVG</value>
+    </rating>
+  </programme>
+<programme start="20261207163000 -0500" stop="20261207170000 -0500" channel="TV.Chile.cl">
+    <title lang="en">Programa pagado</title>
+    <desc lang="en">Programa que muestra diversos productos para la venta.</desc>
+    <category lang="en">Paid Program</category>
+    <category lang="en">Shopping</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p459763_b_v12_bc.jpg" />
+    <previously-shown />
+    <rating system="MPAA">
+      <value>TVG</value>
+    </rating>
+  </programme>
+<programme start="20261207170000 -0500" stop="20261207180000 -0500" channel="TV.Chile.cl">
+    <title lang="en">Pampa Ilusión</title>
+    <desc lang="en">Una apasionada historia donde el amor no respeta tradiciones y suele quebrar con los esquemas de la época, todo ello enmarcado en la salitrera chilena Pampa Ilusión.</desc>
+    <credits>
+      <actor>Claudia di Girolamo</actor>
+      <actor>Francisco Reyes</actor>
+      <actor>Héctor Noguera</actor>
+    </credits>
+    <category lang="en">Soaps</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p460092_b_v8_ab.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261207180000 -0500" stop="20261207190000 -0500" channel="TV.Chile.cl">
+    <title lang="en">Aquelarre</title>
+    <desc lang="en">Una historia de misterios y amores apasionados que se desarrollan en un mágico ambiente en la zona central de Chile.</desc>
+    <credits>
+      <actor>Bastián Bodenhöfer</actor>
+      <actor>Sigrid Alegría</actor>
+      <actor>Álvaro Rudolphy</actor>
+    </credits>
+    <category lang="en">Soaps</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p332214_b_v8_aa.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261207190000 -0500" stop="20261207204000 -0500" channel="TV.Chile.cl">
+    <title lang="en">24 horas central</title>
+    <desc lang="en">La información de mayor importancia internacional, nacional y regional.</desc>
+    <category lang="en">News</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p543003_b_v8_aa.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261207204000 -0500" stop="20261207214500 -0500" channel="TV.Chile.cl">
+    <title lang="en">Pampa Ilusión</title>
+    <desc lang="en">Una apasionada historia donde el amor no respeta tradiciones y suele quebrar con los esquemas de la época, todo ello enmarcado en la salitrera chilena Pampa Ilusión.</desc>
+    <credits>
+      <actor>Claudia di Girolamo</actor>
+      <actor>Francisco Reyes</actor>
+      <actor>Héctor Noguera</actor>
+    </credits>
+    <category lang="en">Soaps</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p460092_b_v8_ab.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261207214500 -0500" stop="20261207224500 -0500" channel="TV.Chile.cl">
+    <title lang="en">Chile circular</title>
+    <desc lang="en">Un viaje por diversas regiones de Chile para visibilizar los conflictos medioambientales de cada localidad y buscar soluciones sostenibles desde la ciencia, la tecnología y la comunidad.</desc>
+    <category lang="en">Environmental</category>
+    <category lang="en">Local</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p30903330_b_v11_ab.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261207224500 -0500" stop="20261208004500 -0500" channel="TV.Chile.cl">
+    <title lang="en">El Medio Día</title>
+    <desc lang="en">El entretenimiento tiene un nuevo espacio en un programa lleno de humor, música, cocina, historias de sueños y emprendimientos.</desc>
+    <category lang="en">Performing Arts</category>
+    <category lang="en">Variety</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p29613717_b_v8_ab.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261208004500 -0500" stop="20261208014500 -0500" channel="TV.Chile.cl">
+    <title lang="en">Aquelarre</title>
+    <desc lang="en">Una historia de misterios y amores apasionados que se desarrollan en un mágico ambiente en la zona central de Chile.</desc>
+    <credits>
+      <actor>Bastián Bodenhöfer</actor>
+      <actor>Sigrid Alegría</actor>
+      <actor>Álvaro Rudolphy</actor>
+    </credits>
+    <category lang="en">Soaps</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p332214_b_v8_aa.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261208014500 -0500" stop="20261208023000 -0500" channel="TV.Chile.cl">
+    <title lang="en">24 Noche</title>
+    <desc lang="en">Las noticias de Chile y el mundo en política, economía, regiones, deportes, fútbol, tecnología, espectáculos, música, cine, televisión y ciencia.</desc>
+    <category lang="en">News</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p372881_b_v8_ac.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261208023000 -0500" stop="20261208033000 -0500" channel="TV.Chile.cl">
+    <title lang="en">Chile circular</title>
+    <desc lang="en">Un viaje por diversas regiones de Chile para visibilizar los conflictos medioambientales de cada localidad y buscar soluciones sostenibles desde la ciencia, la tecnología y la comunidad.</desc>
+    <category lang="en">Environmental</category>
+    <category lang="en">Local</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p30903330_b_v11_ab.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261208033000 -0500" stop="20261208040000 -0500" channel="TV.Chile.cl">
+    <title lang="en">El especialista responde</title>
+    <desc lang="en">Un grupo de especialistas en salud responden las dudas que las personas tienen en la calle.</desc>
+    <category lang="en">News</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p15051081_b_v8_ab.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261208040000 -0500" stop="20261208054500 -0500" channel="TV.Chile.cl">
+    <title lang="en">Chile conectado</title>
+    <desc lang="en">Un espacio dedicado a mostrar la riqueza de la tierra, su gente y su patrimonio, y potenciar la descentralización con un claro foco en las regiones de Chile.</desc>
+    <category lang="en">Travel</category>
+    <category lang="en">Documentary</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p352734_b_v8_aa.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261208054500 -0500" stop="20261208084500 -0500" channel="TV.Chile.cl">
+    <title lang="en">Buenos días a todos</title>
+    <desc lang="en">Programa matutino con temas de actualidad y del espectáculo chileno, concursos y entretenimiento.</desc>
+    <credits>
+      <actor>Julian Elfenbein</actor>
+    </credits>
+    <category lang="en">News Magazine</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p345456_b_v8_af.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261208084500 -0500" stop="20261208110000 -0500" channel="TV.Chile.cl">
+    <title lang="en">El Medio Día</title>
+    <desc lang="en">El entretenimiento tiene un nuevo espacio en un programa lleno de humor, música, cocina, historias de sueños y emprendimientos.</desc>
+    <category lang="en">Performing Arts</category>
+    <category lang="en">Variety</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p29613717_b_v8_ab.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261208110000 -0500" stop="20261208130000 -0500" channel="TV.Chile.cl">
+    <title lang="en">24 Tarde</title>
+    <desc lang="en">La información más relevante a nivel internacional, nacional y regional.</desc>
+    <category lang="en">News</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p319697_b_v11_ab.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261208130000 -0500" stop="20261208140000 -0500" channel="TV.Chile.cl">
+    <title lang="en">Chile conectado</title>
+    <desc lang="en">Un espacio dedicado a mostrar la riqueza de la tierra, su gente y su patrimonio, y potenciar la descentralización con un claro foco en las regiones de Chile.</desc>
+    <category lang="en">Travel</category>
+    <category lang="en">Documentary</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p352734_b_v8_aa.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261208140000 -0500" stop="20261208160000 -0500" channel="TV.Chile.cl">
+    <title lang="en">El Medio Día</title>
+    <desc lang="en">El entretenimiento tiene un nuevo espacio en un programa lleno de humor, música, cocina, historias de sueños y emprendimientos.</desc>
+    <category lang="en">Performing Arts</category>
+    <category lang="en">Variety</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p29613717_b_v8_ab.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261208160000 -0500" stop="20261208163000 -0500" channel="TV.Chile.cl">
+    <title lang="en">Programa pagado</title>
+    <desc lang="en">Programa que muestra diversos productos para la venta.</desc>
+    <category lang="en">Paid Program</category>
+    <category lang="en">Shopping</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p459763_b_v12_bc.jpg" />
+    <previously-shown />
+    <rating system="MPAA">
+      <value>TVG</value>
+    </rating>
+  </programme>
+<programme start="20261208163000 -0500" stop="20261208170000 -0500" channel="TV.Chile.cl">
+    <title lang="en">Programa pagado</title>
+    <desc lang="en">Programa que muestra diversos productos para la venta.</desc>
+    <category lang="en">Paid Program</category>
+    <category lang="en">Shopping</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p459763_b_v12_bc.jpg" />
+    <previously-shown />
+    <rating system="MPAA">
+      <value>TVG</value>
+    </rating>
+  </programme>
+<programme start="20261208170000 -0500" stop="20261208180000 -0500" channel="TV.Chile.cl">
+    <title lang="en">Pampa Ilusión</title>
+    <desc lang="en">Una apasionada historia donde el amor no respeta tradiciones y suele quebrar con los esquemas de la época, todo ello enmarcado en la salitrera chilena Pampa Ilusión.</desc>
+    <credits>
+      <actor>Claudia di Girolamo</actor>
+      <actor>Francisco Reyes</actor>
+      <actor>Héctor Noguera</actor>
+    </credits>
+    <category lang="en">Soaps</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p460092_b_v8_ab.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261208180000 -0500" stop="20261208190000 -0500" channel="TV.Chile.cl">
+    <title lang="en">Aquelarre</title>
+    <desc lang="en">Una historia de misterios y amores apasionados que se desarrollan en un mágico ambiente en la zona central de Chile.</desc>
+    <credits>
+      <actor>Bastián Bodenhöfer</actor>
+      <actor>Sigrid Alegría</actor>
+      <actor>Álvaro Rudolphy</actor>
+    </credits>
+    <category lang="en">Soaps</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p332214_b_v8_aa.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261208190000 -0500" stop="20261208204000 -0500" channel="TV.Chile.cl">
+    <title lang="en">24 horas central</title>
+    <desc lang="en">La información de mayor importancia internacional, nacional y regional.</desc>
+    <category lang="en">News</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p543003_b_v8_aa.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261208204000 -0500" stop="20261208214500 -0500" channel="TV.Chile.cl">
+    <title lang="en">Pampa Ilusión</title>
+    <desc lang="en">Una apasionada historia donde el amor no respeta tradiciones y suele quebrar con los esquemas de la época, todo ello enmarcado en la salitrera chilena Pampa Ilusión.</desc>
+    <credits>
+      <actor>Claudia di Girolamo</actor>
+      <actor>Francisco Reyes</actor>
+      <actor>Héctor Noguera</actor>
+    </credits>
+    <category lang="en">Soaps</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p460092_b_v8_ab.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261208214500 -0500" stop="20261208224500 -0500" channel="TV.Chile.cl">
+    <title lang="en">Chile conectado</title>
+    <desc lang="en">Un espacio dedicado a mostrar la riqueza de la tierra, su gente y su patrimonio, y potenciar la descentralización con un claro foco en las regiones de Chile.</desc>
+    <category lang="en">Travel</category>
+    <category lang="en">Documentary</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p352734_b_v8_aa.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261208224500 -0500" stop="20261208233000 -0500" channel="TV.Chile.cl">
+    <title lang="en">Frutos del país</title>
+    <desc lang="en">Espacio sobre la identidad cultural y productiva de las comarcas chilenas rurales.</desc>
+    <category lang="en">Travel</category>
+    <category lang="en">Local</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p390094_b_v8_ae.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261208233000 -0500" stop="20261209010000 -0500" channel="TV.Chile.cl">
+    <title lang="en">El Medio Día</title>
+    <desc lang="en">El entretenimiento tiene un nuevo espacio en un programa lleno de humor, música, cocina, historias de sueños y emprendimientos.</desc>
+    <category lang="en">Performing Arts</category>
+    <category lang="en">Variety</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p29613717_b_v8_ab.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261209010000 -0500" stop="20261209020000 -0500" channel="TV.Chile.cl">
+    <title lang="en">Aquelarre</title>
+    <desc lang="en">Una historia de misterios y amores apasionados que se desarrollan en un mágico ambiente en la zona central de Chile.</desc>
+    <credits>
+      <actor>Bastián Bodenhöfer</actor>
+      <actor>Sigrid Alegría</actor>
+      <actor>Álvaro Rudolphy</actor>
+    </credits>
+    <category lang="en">Soaps</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p332214_b_v8_aa.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261209020000 -0500" stop="20261209023000 -0500" channel="TV.Chile.cl">
+    <title lang="en">24 Noche</title>
+    <desc lang="en">Las noticias de Chile y el mundo en política, economía, regiones, deportes, fútbol, tecnología, espectáculos, música, cine, televisión y ciencia.</desc>
+    <category lang="en">News</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p372881_b_v8_ac.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261209023000 -0500" stop="20261209033000 -0500" channel="TV.Chile.cl">
+    <title lang="en">Chile conectado</title>
+    <desc lang="en">Un espacio dedicado a mostrar la riqueza de la tierra, su gente y su patrimonio, y potenciar la descentralización con un claro foco en las regiones de Chile.</desc>
+    <category lang="en">Travel</category>
+    <category lang="en">Documentary</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p352734_b_v8_aa.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261209033000 -0500" stop="20261209040000 -0500" channel="TV.Chile.cl">
+    <title lang="en">Frutos del país</title>
+    <desc lang="en">Espacio sobre la identidad cultural y productiva de las comarcas chilenas rurales.</desc>
+    <category lang="en">Travel</category>
+    <category lang="en">Local</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p390094_b_v8_ae.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261209040000 -0500" stop="20261209060000 -0500" channel="TV.Chile.cl">
+    <title lang="en">24 AM</title>
+    <desc lang="en">Repaso de los hechos que marcaron la noche y la madrugada de Chile y el mundo.</desc>
+    <category lang="en">News</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p16604593_b_v8_af.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261209060000 -0500" stop="20261209090000 -0500" channel="TV.Chile.cl">
+    <title lang="en">Buenos días a todos</title>
+    <desc lang="en">Programa matutino con temas de actualidad y del espectáculo chileno, concursos y entretenimiento.</desc>
+    <credits>
+      <actor>Julian Elfenbein</actor>
+    </credits>
+    <category lang="en">News Magazine</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p345456_b_v8_af.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261209090000 -0500" stop="20261209110000 -0500" channel="TV.Chile.cl">
+    <title lang="en">El Medio Día</title>
+    <desc lang="en">El entretenimiento tiene un nuevo espacio en un programa lleno de humor, música, cocina, historias de sueños y emprendimientos.</desc>
+    <category lang="en">Performing Arts</category>
+    <category lang="en">Variety</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p29613717_b_v8_ab.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261209110000 -0500" stop="20261209130000 -0500" channel="TV.Chile.cl">
+    <title lang="en">24 Tarde</title>
+    <desc lang="en">La información más relevante a nivel internacional, nacional y regional.</desc>
+    <category lang="en">News</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p319697_b_v11_ab.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261209130000 -0500" stop="20261209140000 -0500" channel="TV.Chile.cl">
+    <title lang="en">Mamá por siempre</title>
+    <desc lang="en">Espacio de conversación, risas y anécdotas sobre maternidad y paternidad.</desc>
+    <category lang="en">Talk Shows</category>
+    <category lang="en">News Magazine</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p32856778_b_v7_aa.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261209140000 -0500" stop="20261209160000 -0500" channel="TV.Chile.cl">
+    <title lang="en">El Medio Día</title>
+    <desc lang="en">El entretenimiento tiene un nuevo espacio en un programa lleno de humor, música, cocina, historias de sueños y emprendimientos.</desc>
+    <category lang="en">Performing Arts</category>
+    <category lang="en">Variety</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p29613717_b_v8_ab.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261209160000 -0500" stop="20261209163000 -0500" channel="TV.Chile.cl">
+    <title lang="en">Programa pagado</title>
+    <desc lang="en">Programa que muestra diversos productos para la venta.</desc>
+    <category lang="en">Paid Program</category>
+    <category lang="en">Shopping</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p459763_b_v12_bc.jpg" />
+    <previously-shown />
+    <rating system="MPAA">
+      <value>TVG</value>
+    </rating>
+  </programme>
+<programme start="20261209163000 -0500" stop="20261209170000 -0500" channel="TV.Chile.cl">
+    <title lang="en">Programa pagado</title>
+    <desc lang="en">Programa que muestra diversos productos para la venta.</desc>
+    <category lang="en">Paid Program</category>
+    <category lang="en">Shopping</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p459763_b_v12_bc.jpg" />
+    <previously-shown />
+    <rating system="MPAA">
+      <value>TVG</value>
+    </rating>
+  </programme>
+<programme start="20261209170000 -0500" stop="20261209180000 -0500" channel="TV.Chile.cl">
+    <title lang="en">Pampa Ilusión</title>
+    <desc lang="en">Una apasionada historia donde el amor no respeta tradiciones y suele quebrar con los esquemas de la época, todo ello enmarcado en la salitrera chilena Pampa Ilusión.</desc>
+    <credits>
+      <actor>Claudia di Girolamo</actor>
+      <actor>Francisco Reyes</actor>
+      <actor>Héctor Noguera</actor>
+    </credits>
+    <category lang="en">Soaps</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p460092_b_v8_ab.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261209180000 -0500" stop="20261209190000 -0500" channel="TV.Chile.cl">
+    <title lang="en">Aquelarre</title>
+    <desc lang="en">Una historia de misterios y amores apasionados que se desarrollan en un mágico ambiente en la zona central de Chile.</desc>
+    <credits>
+      <actor>Bastián Bodenhöfer</actor>
+      <actor>Sigrid Alegría</actor>
+      <actor>Álvaro Rudolphy</actor>
+    </credits>
+    <category lang="en">Soaps</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p332214_b_v8_aa.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261209190000 -0500" stop="20261209204000 -0500" channel="TV.Chile.cl">
+    <title lang="en">24 horas central</title>
+    <desc lang="en">La información de mayor importancia internacional, nacional y regional.</desc>
+    <category lang="en">News</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p543003_b_v8_aa.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261209204000 -0500" stop="20261209214500 -0500" channel="TV.Chile.cl">
+    <title lang="en">Pampa Ilusión</title>
+    <desc lang="en">Una apasionada historia donde el amor no respeta tradiciones y suele quebrar con los esquemas de la época, todo ello enmarcado en la salitrera chilena Pampa Ilusión.</desc>
+    <credits>
+      <actor>Claudia di Girolamo</actor>
+      <actor>Francisco Reyes</actor>
+      <actor>Héctor Noguera</actor>
+    </credits>
+    <category lang="en">Soaps</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p460092_b_v8_ab.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261209214500 -0500" stop="20261209233000 -0500" channel="TV.Chile.cl">
+    <title lang="en">Mamá por siempre</title>
+    <desc lang="en">Espacio de conversación, risas y anécdotas sobre maternidad y paternidad.</desc>
+    <category lang="en">Talk Shows</category>
+    <category lang="en">News Magazine</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p32856778_b_v7_aa.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261209233000 -0500" stop="20261210010000 -0500" channel="TV.Chile.cl">
+    <title lang="en">El Medio Día</title>
+    <desc lang="en">El entretenimiento tiene un nuevo espacio en un programa lleno de humor, música, cocina, historias de sueños y emprendimientos.</desc>
+    <category lang="en">Performing Arts</category>
+    <category lang="en">Variety</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p29613717_b_v8_ab.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261210010000 -0500" stop="20261210020000 -0500" channel="TV.Chile.cl">
+    <title lang="en">Aquelarre</title>
+    <desc lang="en">Una historia de misterios y amores apasionados que se desarrollan en un mágico ambiente en la zona central de Chile.</desc>
+    <credits>
+      <actor>Bastián Bodenhöfer</actor>
+      <actor>Sigrid Alegría</actor>
+      <actor>Álvaro Rudolphy</actor>
+    </credits>
+    <category lang="en">Soaps</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p332214_b_v8_aa.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261210020000 -0500" stop="20261210023000 -0500" channel="TV.Chile.cl">
+    <title lang="en">24 Noche</title>
+    <desc lang="en">Las noticias de Chile y el mundo en política, economía, regiones, deportes, fútbol, tecnología, espectáculos, música, cine, televisión y ciencia.</desc>
+    <category lang="en">News</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p372881_b_v8_ac.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261210023000 -0500" stop="20261210033000 -0500" channel="TV.Chile.cl">
+    <title lang="en">Mamá por siempre</title>
+    <desc lang="en">Espacio de conversación, risas y anécdotas sobre maternidad y paternidad.</desc>
+    <category lang="en">Talk Shows</category>
+    <category lang="en">News Magazine</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p32856778_b_v7_aa.jpg" />
+    <previously-shown />
+  </programme>
+<programme start="20261210033000 -0500" stop="20261210040000 -0500" channel="TV.Chile.cl">
+    <title lang="en">Frutos del país</title>
+    <desc lang="en">Espacio sobre la identidad cultural y productiva de las comarcas chilenas rurales.</desc>
+    <category lang="en">Travel</category>
+    <category lang="en">Local</category>
+    <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p390094_b_v8_ae.jpg" />
+    <previously-shown />
+  </programme>
+</tv>

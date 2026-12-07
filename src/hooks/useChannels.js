@@ -1,5 +1,5 @@
 import { useState, useMemo, useEffect, useCallback } from 'react'
-import channels from '../data/premiumChannels_clean.json'
+import baseChannels from '../data/demoChannels.json'
 import { applyFilters, getRecentChannels, getChannelGroup } from '../utils/channelFilters'
 
 const FILTER_MAP = {
@@ -12,27 +12,50 @@ const FILTER_MAP = {
   'Documentales':   'Documentales',
 }
 
-export function useChannels() {
-  const [activeFilter, setActiveFilter] = useState(() => {
-    return localStorage.getItem('maglinktv_last_filter') || 'Todos'
-  })
-  
-  useEffect(() => {
-    localStorage.setItem('maglinktv_last_filter', activeFilter)
-  }, [activeFilter])
+const CUSTOM_KEY = 'xukitv_custom_channels'
 
-  const [searchQuery, setSearchQuery]   = useState('')
-  const [show18Plus, setShow18Plus]     = useState(true)
-  const [recentIds, setRecentIds] = useState(() => {
+export function useChannels() {
+  // Canales agregados desde el botón "Agregar lista" (guardados en el navegador)
+  const [customChannels, setCustomChannels] = useState(() => {
     try {
-      return JSON.parse(localStorage.getItem('maglinktv_recents')) || []
+      return JSON.parse(localStorage.getItem(CUSTOM_KEY)) || []
     } catch {
       return []
     }
   })
 
   useEffect(() => {
-    localStorage.setItem('maglinktv_recents', JSON.stringify(recentIds))
+    localStorage.setItem(CUSTOM_KEY, JSON.stringify(customChannels))
+  }, [customChannels])
+
+  const channels = useMemo(() => [...baseChannels, ...customChannels], [customChannels])
+
+  const addCustomChannels = useCallback((list) => {
+    if (list?.length) setCustomChannels(prev => [...prev, ...list])
+  }, [])
+
+  const clearCustomChannels = useCallback(() => setCustomChannels([]), [])
+
+  const [activeFilter, setActiveFilter] = useState(() => {
+    return localStorage.getItem('xukitv_last_filter') || 'Todos'
+  })
+  
+  useEffect(() => {
+    localStorage.setItem('xukitv_last_filter', activeFilter)
+  }, [activeFilter])
+
+  const [searchQuery, setSearchQuery]   = useState('')
+  const [show18Plus, setShow18Plus]     = useState(true)
+  const [recentIds, setRecentIds] = useState(() => {
+    try {
+      return JSON.parse(localStorage.getItem('xukitv_recents')) || []
+    } catch {
+      return []
+    }
+  })
+
+  useEffect(() => {
+    localStorage.setItem('xukitv_recents', JSON.stringify(recentIds))
   }, [recentIds])
 
   const addRecent = useCallback((channelId) => {
@@ -43,19 +66,19 @@ export function useChannels() {
 
   const clearRecents = useCallback(() => {
     setRecentIds([])
-    localStorage.removeItem('maglinktv_recents')
+    localStorage.removeItem('xukitv_recents')
   }, [])
 
   const [favoriteIds, setFavoriteIds] = useState(() => {
     try {
-      return JSON.parse(localStorage.getItem('maglinktv_favorites')) || []
+      return JSON.parse(localStorage.getItem('xukitv_favorites')) || []
     } catch {
       return []
     }
   })
 
   useEffect(() => {
-    localStorage.setItem('maglinktv_favorites', JSON.stringify(favoriteIds))
+    localStorage.setItem('xukitv_favorites', JSON.stringify(favoriteIds))
   }, [favoriteIds])
 
   const toggleFavorite = useCallback((channelId) => {
@@ -86,10 +109,13 @@ export function useChannels() {
       query: searchQuery,
       show18Plus,
     })
-  }, [activeFilter, searchQuery, show18Plus, recentIds, favoriteIds])
+  }, [channels, activeFilter, searchQuery, show18Plus, recentIds, favoriteIds])
 
   return {
     channels,
+    customChannels,
+    addCustomChannels,
+    clearCustomChannels,
     filteredChannels,
     activeFilter,
     setActiveFilter,

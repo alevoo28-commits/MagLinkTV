@@ -2,7 +2,6 @@ import { useState, useEffect, useCallback } from 'react'
 import { DesktopApp } from './DesktopApp'
 import { MaintenanceScreen } from './components/MaintenanceScreen'
 import { SourceOfflineScreen } from './components/SourceOfflineScreen'
-import { UpdateNotification } from './components/UpdateNotification'
 import { WelcomeModal } from './components/WelcomeModal'
 import { InstallPrompt } from './components/InstallPrompt'
 import { TermsPage } from './components/TermsPage'
@@ -12,9 +11,6 @@ export default function App() {
   const [status, setStatus] = useState({ maintenance: false, sourceOffline: false, update: null })
   const [showTerms, setShowTerms] = useState(false)
   const [showSplash, setShowSplash] = useState(true)
-  const [welcomeClosed, setWelcomeClosed] = useState(() => {
-    return localStorage.getItem('maglinktv_hide_welcome') === 'true'
-  })
 
   const checkStatus = useCallback(async () => {
     try {
@@ -62,9 +58,8 @@ export default function App() {
       ) : (
         <>
           <DesktopApp />
-          <WelcomeModal onOpenTerms={() => setShowTerms(true)} onClose={() => setWelcomeClosed(true)} />
+          <WelcomeModal onOpenTerms={() => setShowTerms(true)} />
           <InstallPrompt />
-          {welcomeClosed && <UpdateNotification updateData={status.update} />}
           {showTerms && <TermsPage onClose={() => setShowTerms(false)} />}
         </>
       )}

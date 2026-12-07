@@ -1,7 +1,7 @@
 import { X, ShieldCheck, AlertTriangle, Scale, Globe, Mail, FileText } from 'lucide-react'
 
 const LAST_UPDATED = '22 de abril de 2026'
-const APP_NAME = 'MagLink TV'
+const APP_NAME = 'Xuki TV'
 const CONTACT_EMAIL = 'legal@maglinktv.app'
 
 function Section({ icon: Icon, title, children }) {

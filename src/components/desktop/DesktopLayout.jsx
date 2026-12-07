@@ -66,7 +66,7 @@ function TVSplash({ onEnter }) {
               textShadow: '0 0 30px rgba(0,229,255,0.12), 0 4px 24px rgba(0,0,0,0.9)',
             }}
           >
-            MagLink<span style={{ color: '#00E5FF' }}>·</span>TV
+            Xuki<span style={{ color: '#00E5FF' }}>·</span>TV
           </h1>
         </div>
 
@@ -300,14 +300,18 @@ export function DesktopLayout({
           }
           return
         }
-        e.preventDefault()
+        // preventDefault solo si se cerró algo: así el botón Atrás de Android
+        // sabe que, si no había nada abierto, puede salir de la app
         if (navZone === 'channel') {
           // Go back to filter zone
+          e.preventDefault()
           setNavZone('filter')
         } else if (navZone === 'filter' || gridVisible) {
+          e.preventDefault()
           setGridVisible(false)
           setNavZone('player')
         } else if (document.fullscreenElement) {
+          e.preventDefault()
           document.exitFullscreen()
         }
         return
